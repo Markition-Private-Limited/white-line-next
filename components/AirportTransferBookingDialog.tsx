@@ -105,7 +105,7 @@ type VehicleClass = {
   airport_transfer_rate?: string | number
   airport_extra_km_rate?: string | number
 }
-type ClassVehicle = { id: string; make: string; model: string; year: number; plate_number: string; color: string; status: string; vehicle_front_photo_url: string | null; base_fare?: number; total_price?: number }
+type ClassVehicle = { id: string; make: string; model: string; year: number; plate_number: string; color: string; status: string; vehicle_front_photo_url: string | null; base_fare?: number; total_price?: number; passenger_capacity?: number | null; luggage_capacity?: number | null }
 
 const FLEET_CACHE_TTL_MS = 5 * 60 * 1000
 const fleetClassesCache = new Map<string, { data: VehicleClass[]; timestamp: number }>()
@@ -230,8 +230,6 @@ function getServiceFare(activeClass: VehicleClass | null, service: BookingServic
 }
 
 function buildVehicleCards(activeVehicles: ClassVehicle[], activeClass: VehicleClass | null, service: BookingService, dayDuration: DayDuration): VehicleCard[] {
-  const passengers = activeClass?.passengerCapacity ?? 2
-  const bags = activeClass?.luggageCapacity ?? 4
   const classFare = getServiceFare(activeClass, service, dayDuration)
   const vehicleTitle = (vehicle: ClassVehicle) => {
     const make = vehicle.make.trim()
@@ -247,6 +245,8 @@ function buildVehicleCards(activeVehicles: ClassVehicle[], activeClass: VehicleC
     const image = vehicle.vehicle_front_photo_url ?? getTempFleetImage(title)
     const fareAmount = typeof vehicle.total_price === 'number' ? vehicle.total_price : classFare.amount
     const fareMeta = typeof vehicle.total_price === 'number' ? null : classFare.meta
+    const passengers = vehicle.passenger_capacity ?? activeClass?.passengerCapacity ?? 2
+    const bags = vehicle.luggage_capacity ?? activeClass?.luggageCapacity ?? 4
     return { key: vehicle.id, image, title, passengers, bags, fareAmount, fareMeta }
   })
 }

@@ -325,8 +325,8 @@ export default function FleetCarsSection() {
             name={`${v.make} ${v.model}`}
             img={v.displayImage ?? fallback ?? ''}
             description={cls.description}
-            luggages={cls.luggageCapacity}
-            persons={cls.passengerCapacity}
+            luggages={v.luggageCapacity ?? cls.luggageCapacity}
+            persons={v.passengerCapacity ?? cls.passengerCapacity}
             luggagesLabel={c.luggages}
             personsLabel={c.persons}
             index={startIndex + i}

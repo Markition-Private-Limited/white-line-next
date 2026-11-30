@@ -53,6 +53,8 @@ export type ClassVehicle = {
   vehicle_front_photo_url: string | null
   base_fare?: number
   total_price?: number
+  passenger_capacity?: number | null
+  luggage_capacity?: number | null
 }
 
 export type PublicVehicle = {
@@ -62,6 +64,8 @@ export type PublicVehicle = {
   year: number
   color: string
   displayImage: string | null
+  passengerCapacity: number | null
+  luggageCapacity: number | null
   classId: string
   className: string
 }
@@ -139,6 +143,8 @@ export async function fetchVehiclesForClass(id: string, params: VehicleQueryPara
       vehicle_front_photo_url: proxiedFleetImageUrl(item.vehicle_front_photo_url),
       base_fare: typeof item.base_fare === 'number' ? item.base_fare : undefined,
       total_price: typeof item.total_price === 'number' ? item.total_price : undefined,
+      passenger_capacity: item.passenger_capacity ?? null,
+      luggage_capacity: item.luggage_capacity ?? null,
     }))
     : []
 }
@@ -150,6 +156,8 @@ type RawPublicVehicle = {
   year: number
   color: string
   display_image?: string | null
+  passenger_capacity?: number | null
+  luggage_capacity?: number | null
   vehicle_class?: { id: string; class_name: string }
 }
 
@@ -166,6 +174,8 @@ export async function fetchPublicVehicles(): Promise<PublicVehicle[]> {
       year: v.year,
       color: v.color,
       displayImage: proxiedFleetImageUrl(v.display_image),
+      passengerCapacity: v.passenger_capacity ?? null,
+      luggageCapacity: v.luggage_capacity ?? null,
       classId: v.vehicle_class!.id,
       className: v.vehicle_class!.class_name,
     }))
