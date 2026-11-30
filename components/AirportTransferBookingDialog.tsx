@@ -25,6 +25,7 @@ import { useLanguage } from '../context/LanguageContext'
 import { bookingDialogCopy } from '../lib/bookingDialogCopy'
 import { phoneCountryCodes, isValidPhoneNumber, type CountryCode } from '../lib/phoneCountryCodes'
 import { RadarGraphic, StoreButton } from './AppSection'
+import { PLAY_STORE_URL } from '../lib/appLinks'
 import PlacesAutocompleteField, { type PlaceValue } from './PlacesAutocompleteField'
 import styles from './AirportTransferBookingDialog.module.css'
 import LoginDialog from './LoginDialog'
@@ -2307,7 +2308,7 @@ function SuccessStep({ back, onDone, booking, bookingId }: { back: () => void; o
         <p>{copy.trackBody}</p>
         <div className={styles.stores}>
           <StoreButton variant="apple" mini sub={copy.downloadOn} main={lang === 'ar' ? 'قريباً' : 'Coming Soon'} isRtl={isRtl} />
-          <StoreButton variant="google" mini sub={copy.getItOn} main={lang === 'ar' ? 'قريباً' : 'Coming Soon'} isRtl={isRtl} />
+          <StoreButton variant="google" mini sub={copy.getItOn} main={lang === 'ar' ? 'جوجل بلاي' : 'Google Play'} isRtl={isRtl} href={PLAY_STORE_URL} />
         </div>
         <Image
           className={styles.appPhones}

@@ -3,6 +3,7 @@ import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
 import Image from 'next/image'
 import { useLanguage } from '../context/LanguageContext'
+import { PLAY_STORE_URL } from '../lib/appLinks'
 import appImg    from '../assets/global_app/app.png'
 import appleIcon from '../assets/global_app/apple-logo-svgrepo-com.svg'
 import playIcon  from '../assets/global_app/google-play-svgrepo-com.svg'
@@ -66,12 +67,13 @@ export function RadarGraphic({ className, style }: { className?: string; style?:
 }
 
 /* ── Store button ────────────────────────────────────────────────── */
-export function StoreButton({ variant, compact, mini, sub, main, isRtl, onClick }: { variant: 'apple' | 'google'; compact?: boolean; mini?: boolean; sub: string; main: string; isRtl?: boolean; onClick?: () => void }) {
+export function StoreButton({ variant, compact, mini, sub, main, isRtl, onClick, href }: { variant: 'apple' | 'google'; compact?: boolean; mini?: boolean; sub: string; main: string; isRtl?: boolean; onClick?: () => void; href?: string }) {
   const isApple = variant === 'apple'
   return (
     <a
-      href="#"
-      onClick={(e) => { e.preventDefault(); onClick?.() }}
+      href={href ?? '#'}
+      {...(href ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+      onClick={href ? undefined : (e) => { e.preventDefault(); onClick?.() }}
       className="flex items-center"
       style={{
         background: '#fff',
@@ -211,7 +213,7 @@ export default function AppSection() {
                 transition={{ duration: 0.8, delay: 0.2, ease: [0.25, 0.46, 0.45, 0.94] }}
               >
                 <StoreButton variant="apple" sub={app.apple.sub} main={app.apple.main} isRtl={isRtl} onClick={openDownloadDialog} />
-                <StoreButton variant="google" sub={app.google.sub} main={app.google.main} isRtl={isRtl} onClick={openDownloadDialog} />
+                <StoreButton variant="google" sub={app.google.sub} main={app.google.main} isRtl={isRtl} href={PLAY_STORE_URL} />
               </motion.div>
             </div>
           </div>
@@ -304,7 +306,7 @@ export default function AppSection() {
               style={{ marginBottom: 32 }}
             >
               <StoreButton variant="apple" compact sub={app.apple.sub} main={app.apple.main} isRtl={isRtl} onClick={openDownloadDialog} />
-              <StoreButton variant="google" compact sub={app.google.sub} main={app.google.main} isRtl={isRtl} onClick={openDownloadDialog} />
+              <StoreButton variant="google" compact sub={app.google.sub} main={app.google.main} isRtl={isRtl} href={PLAY_STORE_URL} />
             </motion.div>
 
             <motion.img

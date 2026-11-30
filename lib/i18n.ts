@@ -29,10 +29,10 @@ const en = {
     signIn: 'Sign In',
     signOut: 'Sign Out',
     appDialog: {
-      badge: 'Coming Soon',
+      badge: 'Now on Google Play',
       h1: 'White Line',
-      h2: 'is coming to your phone.',
-      sub: 'The premium chauffeur service is launching soon on iOS and Android. Be the first to experience seamless luxury travel at your fingertips.',
+      h2: 'is now on your phone.',
+      sub: 'Download the White Line Passenger app from Google Play and book premium chauffeur rides at your fingertips. iOS is coming soon.',
       apple:  { sub: 'Get it on', main: 'App Store' },
       google: { sub: 'Get it on', main: 'Google Play' },
     },
@@ -162,7 +162,7 @@ const en = {
     hMob3: 'At Your Fingertips',
     sub: 'Download the White Line Chauffeur Hailing™ app to hail chauffeurs on demand in select cities.',
     apple:  { sub: 'Get it on', main: 'Coming Soon' },
-    google: { sub: 'Get it on', main: 'Coming Soon' },
+    google: { sub: 'Get it on', main: 'Google Play' },
   },
 
   about: {
@@ -1253,10 +1253,10 @@ const en = {
     emailSpamNote: 'Please check your spam or junk folder. If you still haven\'t received it, reach out to us on WhatsApp.',
     whatsapp: '+966 55 073 5956',
     backHome: 'Back to Home',
-    appTitle: 'App Coming Soon',
-    appBody: 'The White Line app is launching soon on iOS and Android.',
+    appTitle: 'Get the App',
+    appBody: 'The White Line app is now on Google Play. iOS is coming soon.',
     apple: { sub: 'Get it on', main: 'Coming Soon' },
-    google: { sub: 'Get it on', main: 'Coming Soon' },
+    google: { sub: 'Get it on', main: 'Google Play' },
   },
 
   bookingFailed: {
@@ -1336,10 +1336,10 @@ const ar: typeof en = {
     signIn: 'تسجيل الدخول',
     signOut: 'تسجيل الخروج',
     appDialog: {
-      badge: 'قريباً',
+      badge: 'الآن على جوجل بلاي',
       h1: 'وايت لاين',
-      h2: 'قادم إلى هاتفك.',
-      sub: 'ستُطلق خدمة التوصيل الفاخرة قريباً على iOS وAndroid. كن أول من يختبر تجربة السفر الفاخرة في متناول يدك.',
+      h2: 'الآن على هاتفك.',
+      sub: 'حمّل تطبيق وايت لاين للركاب من جوجل بلاي واحجز رحلات السائق الفاخرة بسهولة. نسخة iOS قريباً.',
       apple:  { sub: 'احصل عليه من', main: 'آب ستور' },
       google: { sub: 'احصل عليه من', main: 'جوجل بلاي' },
     },
@@ -1469,7 +1469,7 @@ const ar: typeof en = {
     hMob3: 'في متناول يدك',
     sub: 'حمّل تطبيق وايت لاين للطلب الفوري للسائقين في المدن المتاحة.',
     apple:  { sub: 'احصل عليه من', main: 'قريباً' },
-    google: { sub: 'احصل عليه من', main: 'قريباً' },
+    google: { sub: 'احصل عليه من', main: 'جوجل بلاي' },
   },
 
   about: {
@@ -2313,10 +2313,10 @@ const ar: typeof en = {
     emailSpamNote: 'يرجى التحقق من مجلد الرسائل غير المرغوب فيها. إذا لم تستلمه، تواصل معنا عبر واتساب.',
     whatsapp: '‎+966 55 073 5956',
     backHome: 'العودة للرئيسية',
-    appTitle: 'التطبيق قريباً',
-    appBody: 'تطبيق وايت لاين قادم قريباً على iOS وAndroid.',
+    appTitle: 'حمّل التطبيق',
+    appBody: 'تطبيق وايت لاين متوفر الآن على جوجل بلاي. نسخة iOS قريباً.',
     apple: { sub: 'احصل عليه من', main: 'قريباً' },
-    google: { sub: 'احصل عليه من', main: 'قريباً' },
+    google: { sub: 'احصل عليه من', main: 'جوجل بلاي' },
   },
 
   bookingFailed: {

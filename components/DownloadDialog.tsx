@@ -4,6 +4,7 @@ import { X } from 'lucide-react'
 import { useEffect } from 'react'
 import { useLanguage } from '../context/LanguageContext'
 import { RadarGraphic } from './AppSection'
+import { PLAY_STORE_URL } from '../lib/appLinks'
 import appleIcon from '../assets/global_app/apple-logo-svgrepo-com.svg'
 import playIcon  from '../assets/global_app/google-play-svgrepo-com.svg'
 import appImg    from '../assets/global_app/app.png'
@@ -189,9 +190,16 @@ export default function DownloadDialog({ open, onClose }: { open: boolean; onClo
                       <div style={{ background: '#fff', color: '#000', borderRadius: 12, padding: 13, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', border: '1px solid rgba(0,0,0,0.07)', flexShrink: 0 }}>
                         <img src={appleIcon.src ?? appleIcon} alt="App Store" style={{ width: 30, height: 30, objectFit: 'contain', display: 'block', filter: 'none' }} />
                       </div>
-                      <div style={{ background: '#fff', color: '#000', borderRadius: 12, padding: 13, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', border: '1px solid rgba(0,0,0,0.07)', flexShrink: 0 }}>
-                        <img src={playIcon.src ?? playIcon} alt="Google Play" style={{ width: 30, height: 30, objectFit: 'contain', display: 'block', filter: 'none' }} />
-                      </div>
+                      <a
+                        href={PLAY_STORE_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Google Play"
+                        style={{ background: '#fff', color: '#000', borderRadius: 12, padding: '13px 18px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: 10, border: '1px solid rgba(0,0,0,0.07)', flexShrink: 0, textDecoration: 'none', flexDirection: isRtl ? 'row-reverse' : 'row' }}
+                      >
+                        <img src={playIcon.src ?? playIcon} alt="" style={{ width: 30, height: 30, objectFit: 'contain', display: 'block', filter: 'none' }} />
+                        <span style={{ fontFamily: 'Inter, sans-serif', fontSize: 14, fontWeight: 700, color: '#111' }}>{d.google.main}</span>
+                      </a>
                     </motion.div>
                   </div>
                 </div>
