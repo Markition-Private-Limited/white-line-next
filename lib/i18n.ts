@@ -61,7 +61,7 @@ const en = {
     ],
     services: [
       { title: 'Airport Transfer',  desc: 'Airport pickups and drop-offs.' },
-      { title: 'City Trip',           desc: 'Point-to-point travel within Riyadh.' },
+      { title: 'City Trip',           desc: 'Point-to-point travel across Saudi Arabia.' },
       { title: 'Day Service',       desc: 'Full-day vehicle block.' },
       { title: 'Hourly Chauffeur',  desc: 'Keep your chauffeur by the hour.' },
       { title: 'City to City',      desc: 'Intercity travel between major cities.' },
@@ -95,7 +95,7 @@ const en = {
     cards: [
       { title: 'Airport Transfer',   desc: 'Premier airport transfers with real-time flight tracking, proactive delay adjustments, and professional luggage assistance.' },
       { title: 'City to City',        desc: 'Premium intercity travel between Riyadh and major Saudi cities — Makkah, Madinah, and beyond — in absolute comfort and privacy.' },
-      { title: 'City Trip',           desc: 'Private point-to-point travel within Riyadh — relax or conduct business uninterrupted on a direct, single-city journey.' },
+      { title: 'City Trip',           desc: 'Private point-to-point travel across Saudi Arabia — relax or conduct business uninterrupted on a direct journey.' },
       { title: 'Day Service',        desc: 'Full-day dedicated transport for back-to-back meetings, VIP hosting, and multi-location itineraries with continuous vehicle availability.' },
       { title: 'Hourly Chauffeur',   desc: 'A dedicated private chauffeur at your disposal for dynamic itineraries, multiple stops, and complete scheduling flexibility.' },
     ],
@@ -246,7 +246,7 @@ const en = {
       items: [
         { label: 'Airport Transfer',   h1a: 'Seamless ', h1b: 'Airport Transfers', h1c: '',     h2a: '& Flight Tracking',     h2b: '',                      body: 'Start or conclude your international journey with absolute peace of mind through our premier airport transfer service. Featuring real-time flight tracking, proactive schedule adjustments for delayed flights, and professional luggage assistance, our chauffeurs ensure a smooth, effortless transition between the terminal and your final destination.' },
         { label: 'City to City',       h1a: 'Seamless ', h1b: 'Intercity Travel', h1c: '',        h2a: 'Between Major Cities',   h2b: '',                      body: 'Bridge the distance between Riyadh and Saudi Arabia\'s major cities in absolute comfort. Our city-to-city service provides a private, uninterrupted journey in a luxury vehicle — perfect for Riyadh to Makkah, Riyadh to Madinah, and beyond. Relax, prepare for your next engagement, or conduct business confidentially across every mile.' },
-        { label: 'City Trip',           h1a: '',          h1b: 'Point-To-Point', h1c: ' Travel', h2a: 'Within Riyadh',      h2b: '',                      body: 'Move seamlessly across Riyadh in absolute comfort and tranquility. Our City Trip service provides a smooth, private, single-destination journey within an elite luxury vehicle, allowing you to relax, prepare for an upcoming meeting, or conduct confidential business on a direct route across the city.' },
+        { label: 'City Trip',           h1a: '',          h1b: 'Point-To-Point', h1c: ' Travel', h2a: 'Across Saudi Arabia',      h2b: '',                      body: 'Move seamlessly in absolute comfort and tranquility. Our City Trip service provides a smooth, private, single-destination journey within an elite luxury vehicle, allowing you to relax, prepare for an upcoming meeting, or conduct confidential business on a direct route.' },
         { label: 'Day Service',        h1a: 'Dedicated Full-Day', h1b: '',      h1c: '',         h2a: '',                       h2b: 'Professional Transport',  body: "Secure a dedicated professional transportation partner for your entire day's schedule. Perfect for back-to-back corporate meetings, VIP hosting, and complex multi-location event itineraries, this comprehensive service guarantees continuous vehicle availability, flawless coordination, and uncompromised discretion from your first morning departure until late into the evening." },
         { label: 'Hourly Chauffeur',   h1a: 'On-Demand Hourly', h1b: '',        h1c: '',         h2a: '',                       h2b: 'Chauffeur Service',       body: 'Enjoy the ultimate convenience of dedicated mobility with a private chauffeur entirely at your disposal throughout the day. Designed for dynamic, ever-changing itineraries and multiple consecutive stops, this bespoke service offers unmatched flexibility, allowing you to move through your schedule at your own pace while your vehicle and driver remain ready and waiting nearby.' },
       ],
@@ -706,17 +706,17 @@ const en = {
   oneWayRidePage: {
     hero: {
       h1a: 'Direct Point-To-Point',
-      h1b: 'Travel Within Riyadh',
-      sub: 'Experience seamless, point-to-point transportation within Riyadh, meticulously designed for efficiency and elegance. Whether you are heading to a high-stakes corporate briefing, a private appointment, or an evening engagement, your journey remains direct, private, and perfectly timed — entirely within the city.',
+      h1b: 'Travel Across Saudi Arabia',
+      sub: 'Experience seamless, point-to-point transportation across Saudi Arabia, meticulously designed for efficiency and elegance. Whether you are heading to a high-stakes corporate briefing, a private appointment, or an evening engagement, your journey remains direct, private, and perfectly timed — wherever your destination.',
       btn1: 'Book City Trip',
       btn2: 'Explore Service',
     },
     overview: {
       label: 'Service Overview',
-      h1a: 'Elevating Travel Across Riyadh Through',
+      h1a: 'Elevating Point-To-Point Travel Through',
       h1b: 'Uncompromised Punctuality',
       h2: '',
-      body: 'Getting across Riyadh for a single destination should never be complicated by traffic stress or navigation hurdles. Our City Trip service is engineered to provide direct, point-to-point executive transit within the city that gets you where you need to be with absolute efficiency. By removing the friction of driving and parking, we offer a tranquil, climate-controlled cabin where you can relax, review your notes, or prepare mentally for your upcoming engagement, arriving completely composed and on time.',
+      body: 'Getting to a single destination should never be complicated by traffic stress or navigation hurdles. Our City Trip service is engineered to provide direct, point-to-point executive transit that gets you where you need to be with absolute efficiency. By removing the friction of driving and parking, we offer a tranquil, climate-controlled cabin where you can relax, review your notes, or prepare mentally for your upcoming engagement, arriving completely composed and on time.',
     },
     steps: {
       label: 'Precision Logistics',
@@ -725,10 +725,10 @@ const en = {
       h2: 'Designed For Peace Of Mind',
       sub: 'Every journey is different. What remains consistent is the experience our passengers receive — professional chauffeurs, dependable service, premium vehicles and the comfort of knowing everything is taken care of.',
       items: [
-        { num: '01', title: 'Effortless Booking', desc: 'Secure your vehicle seamlessly through our intuitive platform or digital app by simply entering your pickup point, schedule, and destination details within Riyadh to confirm your reservation instantly.' },
-        { num: '02', title: 'Proactive Dispatch', desc: 'Our dispatch system continuously tracks your chauffeur in real time, ensuring a punctual arrival at your exact pickup point across Riyadh, with live status updates sent straight to your phone.' },
+        { num: '01', title: 'Effortless Booking', desc: 'Secure your vehicle seamlessly through our intuitive platform or digital app by simply entering your pickup point, schedule, and destination details to confirm your reservation instantly.' },
+        { num: '02', title: 'Proactive Dispatch', desc: 'Our dispatch system continuously tracks your chauffeur in real time, ensuring a punctual arrival at your exact pickup point, with live status updates sent straight to your phone.' },
         { num: '03', title: 'Doorstep Welcome', desc: 'Step outside and into expert care as your vetted, professional chauffeur greets you at your exact pickup point, ready to assist with any bags or belongings.' },
-        { num: '04', title: 'Tranquil Transit', desc: 'Relax or catch up on work within a private, climate-controlled luxury sanctuary as your chauffeur navigates the optimal route directly across the city to your destination.' },
+        { num: '04', title: 'Tranquil Transit', desc: 'Relax or catch up on work within a private, climate-controlled luxury sanctuary as your chauffeur navigates the optimal route directly to your destination.' },
       ],
     },
     features: {
@@ -739,8 +739,8 @@ const en = {
       h2: 'From Pickup To Destination',
       sub: 'From booking your direct ride to your final drop-off, our streamlined workflow ensures absolute transparency, smooth dispatch, and complete peace of mind.',
       items: [
-        { title: 'Non-Stop City Transit', desc: 'Travel directly from your exact origin to your destination within Riyadh without any unnecessary detours or intermediate stops.' },
-        { title: 'Timely Schedule Execution', desc: 'Arrive at your corporate meetings or private appointments strictly on time, supported by advanced route planning across the city.' },
+        { title: 'Non-Stop Point-To-Point Transit', desc: 'Travel directly from your exact origin to your destination without any unnecessary detours or intermediate stops.' },
+        { title: 'Timely Schedule Execution', desc: 'Arrive at your corporate meetings or private appointments strictly on time, supported by advanced route planning for every journey.' },
         { title: 'Undisturbed Environment', desc: 'Utilize your transit time to make confidential phone calls, handle emails, or simply relax in complete privacy.' },
         { title: 'Premium Fleet Selection', desc: 'Choose from our immaculate range of luxury sedans and executive vehicles designed for refined urban travel.' },
       ],
@@ -761,11 +761,11 @@ const en = {
         },
         {
           q: 'Can I book a City Trip on short notice?',
-          a: 'Yes, subject to chauffeur availability. Most City Trip bookings within Riyadh can be confirmed within minutes through the app or website — no advance notice required.',
+          a: 'Yes, subject to chauffeur availability. Most City Trip bookings can be confirmed within minutes through the app or website — no advance notice required.',
         },
         {
           q: 'How is my City Trip fare calculated?',
-          a: 'Your fare is calculated based on the distance and estimated time between your pickup and drop-off points within Riyadh, plus any applicable tolls. The full fare is shown upfront before you confirm your booking — no surprise charges.',
+          a: 'Your fare is calculated based on the distance and estimated time between your pickup and drop-off points, plus any applicable tolls. The full fare is shown upfront before you confirm your booking — no surprise charges.',
         },
       ],
     },
@@ -1017,7 +1017,7 @@ const en = {
               'Minimum notice: the requested pickup time must be at least 2 hours from the time you make the booking, for every service type.',
               'Airport Transfer: a valid flight number is required so that we can track your flight and schedule your pickup.',
               'Hourly Chauffeur: bookings are made for a 2-hour minimum duration. For longer needs, please choose a Half Day or Full Day booking.',
-              'City Trip: available within Riyadh.',
+              'City Trip: available across Saudi Arabia.',
               'One-Way Ride (city to city): pickup is from Riyadh, with destinations including Dammam, Al Khobar, Jeddah, Makkah, Madinah, Taif, Al Ahsa, Al Ula, Al Kharj, and Al Qasim.',
               'Airport Transfers are available at Riyadh, Jeddah, Dammam, and Madinah airports.',
             ],
@@ -1073,8 +1073,8 @@ const en = {
           {
             title: '5.1 User Cancellations',
             body: 'Cancellation fees are applied based on notice given before the scheduled pickup time:',
-            items: (cutoff: number) => [
-              `More than ${cutoff} ${cutoff === 1 ? 'hour' : 'hours'} before pickup — eligible for a 100% full refund.`,
+            items: (_cutoff: number) => [
+              'More than 4 hours before pickup — eligible for a 100% full refund.',
               '2 to 4 hours before pickup — eligible for a 50% partial refund.',
               'Less than 2 hours before pickup — no refund (non-refundable notice period).',
               'No-show or cancellation after the service has started — full fare will be charged.',
@@ -1167,8 +1167,8 @@ const en = {
   cancellationPolicy: {
     title: 'Cancellation Policy',
     intro: 'Cancellation is allowed at any time. Refund and charges will be applied according to our cancellation policy.',
-    tiers: (cutoff: number) => [
-      { heading: `More than ${cutoff} ${cutoff === 1 ? 'hour' : 'hours'} before pickup`, sub: 'Eligible for a 100% full refund.' },
+    tiers: (_cutoff: number) => [
+      { heading: 'More than 4 hours before pickup', sub: 'Eligible for a 100% full refund.' },
       { heading: '2 to 4 hours before pickup', sub: 'Eligible for a 50% partial refund.' },
       { heading: 'Less than 2 hours before pickup', sub: 'Non-refundable notice period.' },
       { heading: 'No-show or cancellation after start', sub: 'Full fare will be charged to your account.' },
@@ -1368,7 +1368,7 @@ const ar: typeof en = {
     ],
     services: [
       { title: 'نقل المطار',    desc: 'استقبال وتوصيل من وإلى المطار.' },
-      { title: 'رحلة المدن',       desc: 'تنقل من نقطة لأخرى داخل الرياض.' },
+      { title: 'رحلة المدن',       desc: 'تنقل من نقطة لأخرى في مختلف أنحاء المملكة.' },
       { title: 'خدمة اليوم',      desc: 'حجز السيارة ليوم كامل.' },
       { title: 'سائق بالساعة',   desc: 'احتفظ بسائقك الخاص بالساعة.' },
       { title: 'من مدينة إلى مدينة', desc: 'سفر بين كبرى المدن السعودية.' },
@@ -1402,7 +1402,7 @@ const ar: typeof en = {
     cards: [
       { title: 'نقل المطار',    desc: 'نقل مطار احترافي مع تتبع الرحلات فورياً وتعديل المواعيد تلقائياً ومساعدة متخصصة في الأمتعة.' },
       { title: 'من مدينة إلى مدينة', desc: 'سفر فاخر بين الرياض وكبرى مدن المملكة — مكة والمدينة وغيرها — بكل راحة وخصوصية.' },
-      { title: 'رحلة المدن',    desc: 'رحلة خاصة من نقطة إلى نقطة داخل الرياض — استرخِ أو أنجز أعمالك دون انقطاع في رحلة مباشرة داخل المدينة.' },
+      { title: 'رحلة المدن',    desc: 'رحلة خاصة من نقطة إلى نقطة في مختلف أنحاء المملكة — استرخِ أو أنجز أعمالك دون انقطاع في رحلة مباشرة.' },
       { title: 'خدمة اليوم',   desc: 'نقل مخصص ليوم كامل للاجتماعات المتلاحقة واستضافة كبار الشخصيات والفعاليات متعددة المواقع.' },
       { title: 'سائق بالساعة', desc: 'سائق خاص مخصص بالكامل لك طوال اليوم، مع مرونة تامة للتنقل بين مواعيد متعددة وتغييرات فورية في الجدول.' },
     ],
@@ -1543,7 +1543,7 @@ const ar: typeof en = {
       items: [
         { label: 'نقل المطار',     h1a: 'نقل ',           h1b: 'سلس من المطار',   h1c: '',          h2a: 'وتتبع الرحلات',         h2b: '',                     body: 'ابدأ رحلتك الدولية أو اختتمها بتمام الطمأنينة عبر خدمة نقل المطار المتميزة لدينا. مع تتبع الرحلات لحظياً وتعديلات استباقية عند التأخير ومساعدة احترافية بالأمتعة، يضمن سائقونا انتقالاً سلساً بين الصالة ووجهتك النهائية.' },
         { label: 'من مدينة إلى مدينة', h1a: 'سفر ',       h1b: 'سلس بين المدن',   h1c: '',          h2a: 'بين كبرى المدن السعودية', h2b: '',                  body: 'قطع المسافة بين الرياض وكبرى مدن المملكة في راحة تامة. توفر لك خدمتنا بين المدن رحلة خاصة ومريحة على متن مركبة فاخرة — مثالية للتنقل بين الرياض ومكة أو المدينة وغيرها. استرخِ وأنجز أعمالك أو استعد لمواعيدك دون أي انقطاع.' },
-        { label: 'رحلة المدن',     h1a: '',               h1b: 'رحلة مباشرة',    h1c: ' داخل الرياض', h2a: 'من نقطة إلى نقطة',    h2b: '',                     body: 'تنقّل بسلاسة داخل الرياض في راحة وهدوء تامَّين. توفر خدمة رحلة المدن لدينا بيئة خاصة سلسة إلى وجهة واحدة داخل مركبة فاخرة، تتيح لك الاسترخاء والتحضير لاجتماعك القادم أو إجراء أعمالك السرية في رحلة مباشرة عبر المدينة.' },
+        { label: 'رحلة المدن',     h1a: '',               h1b: 'رحلة مباشرة',    h1c: ' في مختلف أنحاء المملكة', h2a: 'من نقطة إلى نقطة',    h2b: '',                     body: 'تنقّل بسلاسة في راحة وهدوء تامَّين. توفر خدمة رحلة المدن لدينا بيئة خاصة سلسة إلى وجهة واحدة داخل مركبة فاخرة، تتيح لك الاسترخاء والتحضير لاجتماعك القادم أو إجراء أعمالك السرية في رحلة مباشرة.' },
         { label: 'خدمة يوم كامل', h1a: 'نقل احترافي',    h1b: '',                 h1c: '',          h2a: '',                      h2b: 'طوال اليوم',           body: 'احجز شريكاً متخصصاً في النقل لجدولك اليومي الكامل. مثالي للاجتماعات المؤسسية المتلاحقة واستضافة كبار الشخصيات والفعاليات متعددة المواقع، يضمن توافر المركبة باستمرار والتنسيق السلس والخصوصية التامة من أول تحرك صباحاً حتى آخر الليل.' },
         { label: 'سائق بالساعة',   h1a: 'سائق خاص',       h1b: '',                 h1c: '',          h2a: '',                      h2b: 'عند الطلب بالساعة',    body: 'استمتع بأقصى درجات المرونة مع سائق خاص تحت تصرفك طوال اليوم. مثالية للمواعيد المتغيرة وعدة محطات متتالية، توفر لك هذه الخدمة حرية التنقل بالوتيرة التي تناسبك بينما تظل مركبتك وسائقك في انتظارك.' },
       ],
@@ -2013,17 +2013,17 @@ const ar: typeof en = {
   oneWayRidePage: {
     hero: {
       h1a: 'نقل مباشر من نقطة إلى نقطة',
-      h1b: 'داخل الرياض',
-      sub: 'استمتع بتنقل سلس من نقطة إلى نقطة داخل الرياض، مصمم بعناية للكفاءة والأناقة. سواء كنت متجهاً إلى اجتماع مؤسسي مهم أو موعد خاص أو مناسبة مسائية، تبقى رحلتك مباشرة وخاصة ومنضبطة التوقيت — داخل حدود المدينة بالكامل.',
+      h1b: 'في مختلف أنحاء المملكة',
+      sub: 'استمتع بتنقل سلس من نقطة إلى نقطة في مختلف أنحاء المملكة، مصمم بعناية للكفاءة والأناقة. سواء كنت متجهاً إلى اجتماع مؤسسي مهم أو موعد خاص أو مناسبة مسائية، تبقى رحلتك مباشرة وخاصة ومنضبطة التوقيت.',
       btn1: 'احجز رحلة المدن',
       btn2: 'استكشف الخدمة',
     },
     overview: {
       label: 'نظرة عامة على الخدمة',
-      h1a: 'الارتقاء بالتنقل داخل الرياض عبر',
+      h1a: 'الارتقاء بالتنقل من نقطة إلى نقطة عبر',
       h1b: 'التزام كامل بالمواعيد',
       h2: '',
-      body: 'لا ينبغي أن يصبح التنقل داخل الرياض إلى وجهة واحدة معقداً بسبب ضغط المرور أو تحديات الملاحة. صُممت خدمة رحلة المدن لتوفير نقل تنفيذي مباشر من نقطة إلى نقطة داخل المدينة يوصلك إلى وجهتك بكفاءة مطلقة. ومن خلال إزالة عناء القيادة والبحث عن مواقف، نوفر لك مقصورة هادئة ومكيّفة يمكنك فيها الاسترخاء أو مراجعة ملاحظاتك أو الاستعداد ذهنياً لموعدك القادم، لتصل بكامل هدوئك وفي الوقت المحدد.',
+      body: 'لا ينبغي أن يصبح التنقل إلى وجهة واحدة معقداً بسبب ضغط المرور أو تحديات الملاحة. صُممت خدمة رحلة المدن لتوفير نقل تنفيذي مباشر من نقطة إلى نقطة يوصلك إلى وجهتك بكفاءة مطلقة. ومن خلال إزالة عناء القيادة والبحث عن مواقف، نوفر لك مقصورة هادئة ومكيّفة يمكنك فيها الاسترخاء أو مراجعة ملاحظاتك أو الاستعداد ذهنياً لموعدك القادم، لتصل بكامل هدوئك وفي الوقت المحدد.',
     },
     steps: {
       label: 'دقة لوجستية',
@@ -2032,10 +2032,10 @@ const ar: typeof en = {
       h2: 'مصممة لراحة البال',
       sub: 'كل رحلة مختلفة. ما يبقى ثابتاً هو التجربة التي يحصل عليها ركابنا — سائقون محترفون وخدمة موثوقة ومركبات فاخرة وراحة البال بأن كل شيء في أيدٍ أمينة.',
       items: [
-        { num: '٠١', title: 'حجز سلس', desc: 'احجز مركبتك بسهولة عبر منصتنا الذكية أو تطبيقنا الرقمي بمجرد إدخال نقطة الانطلاق والجدول الزمني وتفاصيل الوجهة داخل الرياض لتأكيد حجزك فوراً.' },
-        { num: '٠٢', title: 'متابعة استباقية', desc: 'يتابع نظام الإرسال لدينا موقع سائقك لحظياً، ويضمن وصوله في الوقت المحدد إلى نقطة الانطلاق الدقيقة في أي مكان داخل الرياض، مع تحديثات فورية تصلك على هاتفك.' },
+        { num: '٠١', title: 'حجز سلس', desc: 'احجز مركبتك بسهولة عبر منصتنا الذكية أو تطبيقنا الرقمي بمجرد إدخال نقطة الانطلاق والجدول الزمني وتفاصيل الوجهة لتأكيد حجزك فوراً.' },
+        { num: '٠٢', title: 'متابعة استباقية', desc: 'يتابع نظام الإرسال لدينا موقع سائقك لحظياً، ويضمن وصوله في الوقت المحدد إلى نقطة الانطلاق الدقيقة، مع تحديثات فورية تصلك على هاتفك.' },
         { num: '٠٣', title: 'استقبال عند الباب', desc: 'اخرج لتجد سائقاً محترفاً ومدرباً بانتظارك عند نقطة الانطلاق الدقيقة، وجاهزاً لمساعدتك بأمتعتك أو مقتنياتك.' },
-        { num: '٠٤', title: 'رحلة هادئة', desc: 'استرخِ أو تابع عملك في مقصورة فاخرة خاصة ومُكيَّفة بينما يسلك سائقك المسار الأمثل مباشرةً عبر المدينة إلى وجهتك.' },
+        { num: '٠٤', title: 'رحلة هادئة', desc: 'استرخِ أو تابع عملك في مقصورة فاخرة خاصة ومُكيَّفة بينما يسلك سائقك المسار الأمثل مباشرةً إلى وجهتك.' },
       ],
     },
     features: {
@@ -2046,8 +2046,8 @@ const ar: typeof en = {
       h2: 'من الاستقبال حتى الوجهة',
       sub: 'من حجز رحلتك المباشرة حتى الإنزال في وجهتك النهائية، يضمن مسارنا المبسط شفافية كاملة وإرسالاً سلساً وراحة بال تامة.',
       items: [
-        { title: 'تنقل داخل المدينة دون توقف', desc: 'انتقل مباشرة من نقطة انطلاقك الدقيقة إلى وجهتك داخل الرياض دون أي التفافات غير ضرورية أو محطات وسيطة.' },
-        { title: 'تنفيذ دقيق للمواعيد', desc: 'صل إلى اجتماعاتك المؤسسية أو مواعيدك الخاصة في الوقت المحدد، بدعم من تخطيط متقدم للمسارات داخل المدينة.' },
+        { title: 'تنقل مباشر دون توقف', desc: 'انتقل مباشرة من نقطة انطلاقك الدقيقة إلى وجهتك دون أي التفافات غير ضرورية أو محطات وسيطة.' },
+        { title: 'تنفيذ دقيق للمواعيد', desc: 'صل إلى اجتماعاتك المؤسسية أو مواعيدك الخاصة في الوقت المحدد، بدعم من تخطيط متقدم للمسارات في كل رحلة.' },
         { title: 'بيئة هادئة دون إزعاج', desc: 'استفد من وقت الرحلة لإجراء مكالمات سرية أو متابعة البريد الإلكتروني أو الاسترخاء بخصوصية تامة.' },
         { title: 'اختيار من أسطول فاخر', desc: 'اختر من مجموعتنا المتقنة من سيارات السيدان الفاخرة والمركبات التنفيذية المصممة للتنقل الحضري الراقي.' },
       ],
@@ -2068,11 +2068,11 @@ const ar: typeof en = {
         },
         {
           q: 'هل يمكنني حجز رحلة المدن بإشعار قصير؟',
-          a: 'نعم، وفقاً لتوفر السائقين. يمكن تأكيد معظم حجوزات رحلة المدن داخل الرياض خلال دقائق عبر التطبيق أو الموقع — دون الحاجة لإشعار مسبق.',
+          a: 'نعم، وفقاً لتوفر السائقين. يمكن تأكيد معظم حجوزات رحلة المدن خلال دقائق عبر التطبيق أو الموقع — دون الحاجة لإشعار مسبق.',
         },
         {
           q: 'كيف تُحتسب أجرة رحلة المدن؟',
-          a: 'تُحتسب الأجرة بناءً على المسافة والوقت التقديري بين نقطتي الانطلاق والوصول داخل الرياض، بالإضافة إلى أي رسوم عبور مطبّقة. تظهر الأجرة كاملة قبل تأكيد حجزك — دون أي رسوم مفاجئة.',
+          a: 'تُحتسب الأجرة بناءً على المسافة والوقت التقديري بين نقطتي الانطلاق والوصول، بالإضافة إلى أي رسوم عبور مطبّقة. تظهر الأجرة كاملة قبل تأكيد حجزك — دون أي رسوم مفاجئة.',
         },
       ],
     },
@@ -2187,7 +2187,7 @@ const ar: typeof en = {
       { title: '2. الخدمات المقدمة', body: 'تقدم وايت لاين خدمات نقل راقية ومتنوعة تشمل:', subsections: [{ title: '', body: '', items: ['رحلة أحادية — نقل مباشر من نقطة لأخرى', 'سائق بالساعة — سائق خاص مخصص يُحتسب بالساعة', 'رحلة المدن — سفر تنفيذي بين المدن', 'خدمة اليوم — مركبة وسائق مخصصان ليوم كامل', 'نقل المطار — استقبال وتوصيل مع تتبع الرحلات'], footer: 'جميع الخدمات خاضعة للتوفر والتسعير والشروط المحددة عند الحجز. تحتفظ وايت لاين بحق تعديل أو تعليق أو إيقاف أي خدمة في أي وقت.' }] },
       { title: '3. شروط الخدمة', body: 'يوضح هذا القسم آلية الحجز المسبق، وكيفية تأكيد الحجز ووقته، وموعد تقديم الخدمة.', subsections: [
         { title: '3.1 عملية الحجز', body: 'يمكن إجراء الحجوزات عبر موقعنا الإلكتروني أو تطبيق الجوال أو بالتواصل مع فريق الكونسيرج مباشرة. قبل إتمام الحجز، يُحتسب السعر للرحلة والمركبة المختارتين ويُعرض عليك لمراجعته، وسيُطلب منك إتمام الدفع عبر بوابة الدفع الآمنة لدينا. تحتفظ وايت لاين بحق رفض أي طلب حجز وفق تقديرها الخاص.', items: [] },
-        { title: '3.2 متطلبات الحجز المسبق', body: 'تُجرى جميع الحجوزات مسبقاً لتاريخ ووقت محددين، وفق المتطلبات التالية:', items: ['الحد الأدنى للإشعار المسبق: يجب أن يكون وقت الاستلام المطلوب بعد ساعتين على الأقل من وقت إجراء الحجز، لجميع أنواع الخدمات.', 'نقل المطار: يلزم إدخال رقم رحلة صحيح لنتمكن من تتبع رحلتك وجدولة الاستلام.', 'سائق بالساعة: تُجرى الحجوزات لمدة أدنى قدرها ساعتان. للمدد الأطول يُرجى اختيار حجز نصف يوم أو يوم كامل.', 'رحلة المدينة: متاحة داخل مدينة الرياض.', 'رحلة أحادية (بين المدن): يكون الاستلام من الرياض، وتشمل الوجهات: الدمام والخبر وجدة ومكة المكرمة والمدينة المنورة والطائف والأحساء والعلا والخرج والقصيم.', 'نقل المطار متاح في مطارات الرياض وجدة والدمام والمدينة المنورة.'], footer: 'تظل جميع الحجوزات خاضعة لتوفر المركبات والسائقين.' },
+        { title: '3.2 متطلبات الحجز المسبق', body: 'تُجرى جميع الحجوزات مسبقاً لتاريخ ووقت محددين، وفق المتطلبات التالية:', items: ['الحد الأدنى للإشعار المسبق: يجب أن يكون وقت الاستلام المطلوب بعد ساعتين على الأقل من وقت إجراء الحجز، لجميع أنواع الخدمات.', 'نقل المطار: يلزم إدخال رقم رحلة صحيح لنتمكن من تتبع رحلتك وجدولة الاستلام.', 'سائق بالساعة: تُجرى الحجوزات لمدة أدنى قدرها ساعتان. للمدد الأطول يُرجى اختيار حجز نصف يوم أو يوم كامل.', 'رحلة المدن: متاحة في مختلف أنحاء المملكة.', 'رحلة أحادية (بين المدن): يكون الاستلام من الرياض، وتشمل الوجهات: الدمام والخبر وجدة ومكة المكرمة والمدينة المنورة والطائف والأحساء والعلا والخرج والقصيم.', 'نقل المطار متاح في مطارات الرياض وجدة والدمام والمدينة المنورة.'], footer: 'تظل جميع الحجوزات خاضعة لتوفر المركبات والسائقين.' },
         { title: '3.3 تأكيد الحجز', body: 'بعد تقديم الحجز، نسجّل طلبك ويقوم فريقنا بمراجعته. يُعدّ حجزك مؤكداً فقط عند استلامك تأكيداً من وايت لاين على البريد الإلكتروني الذي قدّمته، وحتى ذلك الحين يُعامل طلبك على أنه قيد الانتظار. يمكنك متابعة حالة حجزك في أي وقت ضمن «رحلاتي»، حيث تنتقل من «بانتظار السائق» إلى «تم تعيين السائق» ثم «مؤكد». إذا لم تستلم تأكيداً واقترب موعد الاستلام، يُرجى التواصل معنا عبر البيانات الواردة في القسم 13.', items: [] },
         { title: '3.4 موعد تقديم الخدمة', body: 'بعد تأكيد حجزك، ستقدّم وايت لاين الخدمة في التاريخ والوقت وموقع الاستلام المذكورة في حجزك. يعيّن فريق العمليات لدينا سائقاً ومركبة لحجزك، ويمكنك متابعة تقدم رحلتك ضمن «رحلاتي» وهي تنتقل بين «تم تعيين السائق» و«في الطريق» و«وصل السائق» و«جارٍ المشوار». تنتهي الخدمة عند وصولك إلى وجهتك أو عند انتهاء المدة المحجوزة. يجري التعامل مع وقت الانتظار الإضافي أو تغيير المسار أو المحطات الإضافية وفق ما ورد في القسم 4.1.', items: [] },
         { title: '3.5 دقة المعلومات', body: 'أنت مسؤول عن تقديم معلومات دقيقة وكاملة عند الحجز، بما تشمل مواقع الاستلام والتسليم والتواريخ وعدد الركاب وأي متطلبات خاصة.', items: [] },
@@ -2199,10 +2199,12 @@ const ar: typeof en = {
         { title: '4.3 فواتير الشركات وB2B', body: 'يحق للعملاء المؤسسيين المعتمدين الحصول على فواتير شهرية وفق اتفاقيات حساباتهم وحدود الائتمان المحددة.', items: [] },
       ]},
       { title: '5. سياسة الإلغاء والاسترداد', body: '', subsections: [
-        { title: '5.1 الإلغاء من قبل المستخدم', body: 'تُطبَّق رسوم الإلغاء بناءً على مدة الإشعار المُقدَّم قبل موعد الاستلام:', items: (cutoff: number) => {
-          const h = cutoff === 1 ? 'ساعة' : cutoff === 2 ? 'ساعتين' : `${cutoff} ساعات`
-          return [`قبل أكثر من ${h} من الاستلام — مؤهل لاسترداد كامل بنسبة 100٪.`, 'من ساعتين إلى 4 ساعات قبل الاستلام — مؤهل لاسترداد جزئي بنسبة 50٪.', 'أقل من ساعتين قبل الاستلام — لا استرداد (فترة غير قابلة للاسترداد).', 'عدم الحضور أو الإلغاء بعد بدء الخدمة — سيُحتسب كامل مبلغ الأجرة.']
-        } },
+        { title: '5.1 الإلغاء من قبل المستخدم', body: 'تُطبَّق رسوم الإلغاء بناءً على مدة الإشعار المُقدَّم قبل موعد الاستلام:', items: (_cutoff: number) => [
+          'قبل أكثر من 4 ساعات من الاستلام — مؤهل لاسترداد كامل بنسبة 100٪.',
+          'من ساعتين إلى 4 ساعات قبل الاستلام — مؤهل لاسترداد جزئي بنسبة 50٪.',
+          'أقل من ساعتين قبل الاستلام — لا استرداد (فترة غير قابلة للاسترداد).',
+          'عدم الحضور أو الإلغاء بعد بدء الخدمة — سيُحتسب كامل مبلغ الأجرة.',
+        ] },
         { title: '5.2 الإلغاء من قبل وايت لاين', body: 'في الحالات النادرة التي تضطر فيها وايت لاين لإلغاء حجز مؤكد، سنُخطرك فوراً ونقدم استرداداً كاملاً أو إعادة جدولة دون رسوم.', items: [] },
         { title: '5.3 المبالغ المستردة', body: 'تُعالَج المبالغ المستردة المؤهلة على وسيلة الدفع الأصلية خلال 7 أيام عمل، وفقاً لسياسات مزود الدفع ذي الصلة. لا تتحمل وايت لاين المسؤولية عن التأخيرات الناجمة عن معالجات الدفع الخارجية.', items: [] },
       ]},
@@ -2224,15 +2226,12 @@ const ar: typeof en = {
   cancellationPolicy: {
     title: 'سياسة الإلغاء',
     intro: 'يُسمح بالإلغاء في أي وقت. سيتم تطبيق سياسة الاسترداد والرسوم وفقاً لسياسة الإلغاء لدينا.',
-    tiers: (cutoff: number) => {
-      const h = cutoff === 1 ? 'ساعة' : cutoff === 2 ? 'ساعتين' : `${cutoff} ساعات`
-      return [
-        { heading: `قبل أكثر من ${h} من موعد الاستلام`, sub: 'مؤهل لاسترداد كامل بنسبة 100٪.' },
-        { heading: 'من ساعتين إلى 4 ساعات قبل الاستلام', sub: 'مؤهل لاسترداد جزئي بنسبة 50٪.' },
-        { heading: 'أقل من ساعتين قبل الاستلام', sub: 'فترة غير قابلة للاسترداد.' },
-        { heading: 'عدم الحضور أو الإلغاء بعد بدء الخدمة', sub: 'سيُحتسب كامل مبلغ الأجرة على حسابك.' },
-      ]
-    },
+    tiers: (_cutoff: number) => [
+      { heading: 'قبل أكثر من 4 ساعات من موعد الاستلام', sub: 'مؤهل لاسترداد كامل بنسبة 100٪.' },
+      { heading: 'من ساعتين إلى 4 ساعات قبل الاستلام', sub: 'مؤهل لاسترداد جزئي بنسبة 50٪.' },
+      { heading: 'أقل من ساعتين قبل الاستلام', sub: 'فترة غير قابلة للاسترداد.' },
+      { heading: 'عدم الحضور أو الإلغاء بعد بدء الخدمة', sub: 'سيُحتسب كامل مبلغ الأجرة على حسابك.' },
+    ],
     gotIt: 'حسناً، فهمت',
   },
 

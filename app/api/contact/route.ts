@@ -8,9 +8,13 @@ const CONTACT_API = `${process.env.FLEET_API_BASE_URL}/api/v1/public/support/con
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json()
+    const acceptLanguage = req.headers.get('Accept-Language')
     const res = await fetch(CONTACT_API, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: {
+        'Content-Type': 'application/json',
+        ...(acceptLanguage ? { 'Accept-Language': acceptLanguage } : {}),
+      },
       body: JSON.stringify(body),
     })
 

@@ -1,6 +1,7 @@
 'use client'
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
 import { type LangCode, type Translations, LANG_META, translations } from '../lib/i18n'
+import '../lib/apiLanguageHeader'
 
 interface LanguageContextValue {
   lang: LangCode

@@ -150,9 +150,6 @@ const en = {
   totalFare: 'Total Fare',
   fareLoading: 'Calculating fare…',
   fareError: 'Unable to calculate fare. Please try again later.',
-  fareApiErrors: {
-    city_to_city_riyadh: 'City-to-city trips can only be booked from Riyadh. Please update your pickup location.',
-  } as Record<string, string>,
   bookingSubmitError: 'Something went wrong. Please try again later.',
   bookingAuthError: 'Your session has expired. Please sign in again to continue.',
   bookingAuthErrorAction: 'Sign in again',
@@ -389,9 +386,6 @@ const ar: typeof en = {
   totalFare: 'الإجمالي',
   fareLoading: 'جارٍ حساب السعر…',
   fareError: 'تعذّر حساب السعر. يرجى المحاولة مجدداً لاحقاً.',
-  fareApiErrors: {
-    city_to_city_riyadh: 'رحلات المدن متاحة فقط انطلاقاً من الرياض. يرجى تغيير موقع الاستلام.',
-  } as Record<string, string>,
   bookingSubmitError: 'حدث خطأ ما. يرجى المحاولة مجدداً لاحقاً.',
   bookingAuthError: 'انتهت جلستك. يرجى تسجيل الدخول مجدداً للمتابعة.',
   bookingAuthErrorAction: 'تسجيل الدخول مجدداً',

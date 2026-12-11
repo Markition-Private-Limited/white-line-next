@@ -1,4 +1,5 @@
 import { execFile } from 'child_process'
+import { headers } from 'next/headers'
 
 if (!process.env.FLEET_API_BASE_URL) {
   throw new Error('FLEET_API_BASE_URL is not set. Add it to .env.local (e.g. FLEET_API_BASE_URL=http://34.166.167.2)')
@@ -55,12 +56,27 @@ function curlRequest<T>(method: 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE', pat
   })
 }
 
-async function fleetRequest<T>(method: 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE', path: string, body?: unknown, options: FleetRequestOptions = {}): Promise<FleetHttpResult<T>> {
+// Forwards the browser's currently selected site language (sent as Accept-Language
+// on requests to our own /api/* routes, see lib/apiLanguageHeader.ts) on to the
+// fleet backend, so its responses can be localized.
+async function withAcceptLanguage(options: FleetRequestOptions): Promise<FleetRequestOptions> {
+  if (options.headers?.['Accept-Language']) return options
   try {
-    return await fetchRequest<T>(method, path, body, options)
+    const acceptLanguage = (await headers()).get('accept-language')
+    if (!acceptLanguage) return options
+    return { ...options, headers: { 'Accept-Language': acceptLanguage, ...options.headers } }
+  } catch {
+    return options
+  }
+}
+
+async function fleetRequest<T>(method: 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE', path: string, body?: unknown, options: FleetRequestOptions = {}): Promise<FleetHttpResult<T>> {
+  const resolvedOptions = await withAcceptLanguage(options)
+  try {
+    return await fetchRequest<T>(method, path, body, resolvedOptions)
   } catch (error) {
     console.warn(`[fleetHttp] fetch failed for ${method} ${path}; retrying with curl`, error)
-    return curlRequest<T>(method, path, body, options)
+    return curlRequest<T>(method, path, body, resolvedOptions)
   }
 }
 

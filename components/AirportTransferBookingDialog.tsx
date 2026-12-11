@@ -1436,7 +1436,7 @@ function CityTripDetails({ booking, updateBooking, next, back, onLoginRequest }:
       <h2 className={styles.title}>{copy.tripDetails}</h2>
       <p className={styles.subtitle}>{copy.tripSubtitle}</p>
 
-      <LocationScheduleFields booking={booking} updateBooking={updateBooking} attempted={attempted} riyadhOnly />
+      <LocationScheduleFields booking={booking} updateBooking={updateBooking} attempted={attempted} />
 
       <BookingForSection booking={booking} updateBooking={updateBooking} back={back} next={next} tripComplete={tripIsComplete(booking)} onAttempt={() => setAttempted(true)} onLoginRequest={onLoginRequest} />
     </>
@@ -2106,12 +2106,7 @@ function FareStep({ back, onSuccess, onRedirecting, booking, fullDayHours = 8 }:
           try {
             const errJson = await res.json()
             const msg: string = errJson?.message ?? ''
-            const fareApiErrors = copy.fareApiErrors ?? {}
-            let matched: string | null = null
-            if (msg.toLowerCase().includes('city_to_city') || msg.toLowerCase().includes('riyadh')) {
-              matched = fareApiErrors['city_to_city_riyadh'] ?? null
-            }
-            if (matched) setFareApiErrorMessage(matched)
+            if (msg) setFareApiErrorMessage(msg)
           } catch { /* ignore */ }
           setFareError(true); setFareLoading(false); return
         }

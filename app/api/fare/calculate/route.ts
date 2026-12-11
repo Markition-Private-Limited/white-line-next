@@ -10,6 +10,7 @@ export async function POST(req: NextRequest) {
     const body = await req.json()
     const options = authHeader ? { headers: { Authorization: authHeader } } : undefined
     const { status, data } = await fleetPost(path, body, options)
+    console.log('[fare/calculate][debug] incoming Accept-Language:', req.headers.get('Accept-Language'), 'backend status:', status, 'backend data:', JSON.stringify(data))
     return NextResponse.json(data, { status })
   } catch (err) {
     console.error('[fare/calculate] failed:', err)

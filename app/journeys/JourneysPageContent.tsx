@@ -402,11 +402,11 @@ function BookingDetailDialog({ id, lang, dir, onClose, onCancelled, cutoffHours 
     }
   }, [id])
 
-  // Cancellation is blocked within 2 hours of pickup (backend rule — we mirror it client-side)
+  // Cancellation is blocked within cutoffHours of pickup (backend rule — we mirror it client-side)
   const cutoffPassed = detail?.scheduledDatetime
     ? (() => {
         const ms = new Date(detail.scheduledDatetime!).getTime()
-        return !isNaN(ms) && (ms - Date.now()) < 2 * 60 * 60 * 1000
+        return !isNaN(ms) && (ms - Date.now()) < cutoffHours * 60 * 60 * 1000
       })()
     : false
   const canCancel = detail ? CANCELLABLE_STATUSES.has(detail.status) && !cutoffPassed : false
@@ -731,8 +731,8 @@ function BookingDetailDialog({ id, lang, dir, onClose, onCancelled, cutoffHours 
                       <AlertCircle size={14} style={{ color: '#b45309', flexShrink: 0, marginTop: 1 }} />
                       <span style={{ fontFamily: 'Inter, sans-serif', fontSize: 12.5, color: '#92400e', lineHeight: 1.5 }}>
                         {isAr
-                          ? 'لا يمكن الإلغاء — انتهت فترة الإلغاء (أقل من ساعتين قبل الرحلة).'
-                          : 'Cancellation unavailable — less than 2 hours before pickup.'}
+                          ? `لا يمكن الإلغاء — انتهت فترة الإلغاء (أقل من ${cutoffHours === 1 ? 'ساعة' : cutoffHours === 2 ? 'ساعتين' : `${cutoffHours} ساعات`} قبل الرحلة).`
+                          : `Cancellation unavailable — less than ${cutoffHours} ${cutoffHours === 1 ? 'hour' : 'hours'} before pickup.`}
                       </span>
                     </div>
                   )}
