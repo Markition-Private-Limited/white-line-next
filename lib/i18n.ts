@@ -160,7 +160,7 @@ const en = {
     hMob1: 'Professional',
     hMob2: 'Chauffeurs',
     hMob3: 'At Your Fingertips',
-    sub: 'Download the White Line Chauffeur Hailing™ app to hail chauffeurs on demand in select cities.',
+    sub: 'Download the White Line Passenger app to book professional chauffeurs in select cities.',
     apple:  { sub: 'Get it on', main: 'Coming Soon' },
     google: { sub: 'Get it on', main: 'Google Play' },
   },
@@ -327,7 +327,7 @@ const en = {
       cards: [
         { title: 'Call Us',            value: '+966 55 643 1546',     sub: 'For bookings and immediate assistance' },
         { title: 'Email Us',           value: 'booking@whitelineglobal.com', sub: 'We aim to respond as quickly as possible' },
-        { title: 'Support Available',  value: '24/7 Customer Support', sub: 'For active rides and urgent inquiries' },
+        { title: 'Support Available',  value: 'Sat–Thu, 9:30 AM – 5:30 PM', sub: 'For active rides and urgent inquiries' },
       ],
     },
     form: {
@@ -1467,7 +1467,7 @@ const ar: typeof en = {
     hMob1: 'سائقون',
     hMob2: 'محترفون',
     hMob3: 'في متناول يدك',
-    sub: 'حمّل تطبيق وايت لاين للطلب الفوري للسائقين في المدن المتاحة.',
+    sub: 'حمّل تطبيق وايت لاين للركاب لحجز سائقين محترفين في المدن المتاحة.',
     apple:  { sub: 'احصل عليه من', main: 'قريباً' },
     google: { sub: 'احصل عليه من', main: 'جوجل بلاي' },
   },
@@ -1634,7 +1634,7 @@ const ar: typeof en = {
       cards: [
         { title: 'اتصل بنا',    value: '+966 55 643 1546',     sub: 'للحجوزات والمساعدة الفورية' },
         { title: 'راسلنا',      value: 'booking@whitelineglobal.com', sub: 'نسعى للرد بأسرع وقت ممكن' },
-        { title: 'الدعم متاح', value: 'دعم العملاء ٢٤/٧',       sub: 'للرحلات الجارية والاستفسارات العاجلة' },
+        { title: 'الدعم متاح', value: 'السبت–الخميس، 9:30 صباحاً – 5:30 مساءً',       sub: 'للرحلات الجارية والاستفسارات العاجلة' },
       ],
     },
     form: {

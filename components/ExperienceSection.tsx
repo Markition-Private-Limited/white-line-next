@@ -11,9 +11,6 @@ import carouselImg5 from '../assets/home_carousel/carousel-image-diff-format.jpg
 
 const IMAGES = [carouselImg1, carouselImg2, carouselImg3, carouselImg4, carouselImg5].map((image: StaticImageData) => image.src)
 
-// Numeric values stay constant; labels come from translations
-const STAT_NUMS = [50, 500, 99, null]
-
 const TOTAL = 5
 
 function useInView(threshold = 0.15) {
@@ -30,58 +27,6 @@ function useInView(threshold = 0.15) {
     return () => obs.disconnect()
   }, [threshold])
   return { ref, inView }
-}
-
-function useStatsInView() {
-  const ref = useRef<HTMLDivElement>(null)
-  const [inView, setInView] = useState(false)
-  useEffect(() => {
-    const el = ref.current
-    if (!el) return
-    const obs = new IntersectionObserver(
-      ([e]) => { if (e.isIntersecting) setInView(true) },
-      { threshold: 0.3 }
-    )
-    obs.observe(el)
-    return () => obs.disconnect()
-  }, [])
-  return { ref, inView }
-}
-
-function useCountUp(target: number | null, inView: boolean, duration = 2400) {
-  const [count, setCount] = useState(0)
-  const hasRun = useRef(false)
-  const rafRef = useRef<number>(0)
-
-  useEffect(() => {
-    if (!inView || target === null || hasRun.current) return
-    hasRun.current = true
-    let start: number | null = null
-
-    const step = (ts: number) => {
-      if (!start) start = ts
-      const t = Math.min((ts - start) / duration, 1)
-      const eased = 1 - Math.pow(1 - t, 3)
-      setCount(Math.round(eased * target))
-      if (t < 1) rafRef.current = requestAnimationFrame(step)
-    }
-
-    rafRef.current = requestAnimationFrame(step)
-    return () => cancelAnimationFrame(rafRef.current)
-  }, [inView, target, duration])
-
-  return target === null ? null : count
-}
-
-function StatNumber({ num, suffix, inView, delay }: { num: number | null; suffix: string; inView: boolean; delay: number }) {
-  const { lang } = useLanguage()
-  const count = useCountUp(num, inView, 2400 + delay * 150)
-  const formatted = count === null ? null : count.toLocaleString(lang === 'ar' ? 'ar-SA' : 'en-US')
-  return (
-    <span dir="ltr" style={{ unicodeBidi: 'isolate' }}>
-      {num === null ? suffix : `${formatted}${suffix}`}
-    </span>
-  )
 }
 
 function useIsMobile() {
@@ -116,48 +61,6 @@ function getCardStyle(index: number, active: number, isMobile: boolean): React.C
     transition: 'all 0.65s cubic-bezier(0.4, 0, 0.2, 1)',
     cursor: abs === 0 ? 'default' : 'pointer',
   }
-}
-
-export function StatsRow() {
-  const { trans } = useLanguage()
-  const stats = trans.experience.stats.map((s, i) => ({ ...s, num: STAT_NUMS[i] }))
-  const { ref, inView } = useStatsInView()
-  return (
-    <div
-      ref={ref}
-      className="grid grid-cols-2 sm:grid-cols-4"
-      style={{ borderTop: '1px solid #e5e7eb' }}
-    >
-      {stats.map((s, i) => (
-        <div
-          key={i}
-          className={`py-8 px-6 sm:px-10 ${i < stats.length - 1 ? 'border-r border-gray-200' : ''}`}
-        >
-          <p
-            className="font-bold mb-1"
-            style={{
-              fontFamily: 'Montserrat, sans-serif',
-              fontSize: 'clamp(30px, 4vw, 48px)',
-              color: '#294244',
-            }}
-          >
-            <StatNumber num={s.num} suffix={s.suffix} inView={inView} delay={i} />
-          </p>
-          <p
-            className="leading-snug"
-            style={{
-              fontFamily: 'Inter, sans-serif',
-              fontSize: 'clamp(11px, 1.2vw, 13px)',
-              whiteSpace: 'pre-line',
-              color: '#828282',
-            }}
-          >
-            {s.label}
-          </p>
-        </div>
-      ))}
-    </div>
-  )
 }
 
 export default function ExperienceSection() {
@@ -361,11 +264,6 @@ export default function ExperienceSection() {
             </div>
           </div>
         )}
-      </div>
-
-      {/* Stats — full width, no centre cap */}
-      <div className="mt-16 px-6 sm:px-12 lg:px-20" style={fadeUp(0.35)}>
-        <StatsRow />
       </div>
     </section>
   )

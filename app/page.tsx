@@ -6,7 +6,6 @@ import ServicesSection from '@/components/ServicesSection'
 import WhyChooseSection from '@/components/WhyChooseSection'
 import JourneySection from '@/components/JourneySection'
 import FleetSection from '@/components/FleetSection'
-import TestimonialsSection from '@/components/TestimonialsSection'
 import AppSection from '@/components/AppSection'
 import HomePaymentChecker from '@/components/HomePaymentChecker'
 
@@ -26,7 +25,6 @@ export default function HomePage() {
       <WhyChooseSection />
       <JourneySection />
       <FleetSection />
-      <TestimonialsSection />
       <AppSection />
     </>
   )
