@@ -829,147 +829,148 @@ const en = {
     hero: {
       h1a: 'Privacy',
       h1b: 'Policy',
-      sub: 'At White Line, we deeply value your privacy and are committed to safeguarding the personal and professional information you entrust to us. This Privacy Policy outlines how we collect, use, disclose, and protect your data when you interact with our executive transport platforms, applications, and services.',
+      sub: 'This Privacy Policy explains how White Line collects, uses, shares and protects your personal data when you use our website, the White Line Passenger App, the B2B Client Portal and our chauffeur services, under the Saudi Personal Data Protection Law (PDPL).',
     },
-    effectiveDate: 'Effective Date: August 17, 2026',
-    copyright: 'White Line. All rights reserved.',
-    intro: 'At White Line ("White Line," "we," "us," or "our"), we are committed to protecting your privacy and safeguarding the personal and professional information you entrust to us. This Privacy Policy explains how we collect, use, process, store, disclose, and protect your information when you access or use our website, mobile applications, customer portals, corporate/B2B platforms, and luxury chauffeur and ride-hailing services (collectively, the "Services"). By accessing or using our Services, you acknowledge that you have read and understood this Privacy Policy. If you do not agree with the practices described in this Privacy Policy, please discontinue use of our Services.',
+    effectiveDate: 'Last updated: December 2026',
+    copyright: 'White Line Set Establishment. All rights reserved.',
+    intro: 'This Privacy Policy explains how White Line collects, uses, shares and protects personal data when you use our website (whitelineglobal.com), the White Line Passenger App, the B2B Client Portal and our chauffeur services. It is issued under the Saudi Personal Data Protection Law (PDPL) and its Implementing Regulations.',
     sections: [
       {
-        title: '1. Information We Collect',
-        body: 'We may collect different categories of information, depending on how you interact with White Line, including when you create an account, book a ride, request customer support, use our website or mobile application, or communicate with us.',
+        title: '1. Who We Are',
+        body: 'The data controller is White Line Set Establishment, Commercial Registration No. 7021315119, RHGA7630, King Abdulaziz Road, Al Muruj, Riyadh 12282, Kingdom of Saudi Arabia ("White Line", "we", "us"). Privacy contact: booking@whitelineglobal.com · +966 55 643 1546.',
+        subsections: [],
+      },
+      {
+        title: '2. Personal Data We Collect',
+        body: '',
         subsections: [
-          {
-            title: '1.1 Personal Information',
-            body: 'When you create an account, make a booking, or otherwise interact with our Services, we may collect:',
-            items: ['Full name', 'Email address', 'Phone number', 'Residential or business address', 'Account login and profile information', 'Date of birth or other identification information where required for service verification', 'Communication preferences', 'Information provided when contacting customer support'],
-          },
-          {
-            title: '1.2 Booking and Transportation Information',
-            body: 'To provide our chauffeur and transportation services, we may collect information associated with your bookings, including:',
-            items: ['Pickup and drop-off locations', 'Pickup and drop-off times', 'Travel dates', 'Booking history', 'Passenger information', 'Number of passengers', 'Special transportation requests', 'Chauffeur or vehicle preferences', 'Flight information when provided for airport transfers', 'Additional instructions provided during the booking process', 'Information relating to ride cancellations, modifications, or disputes'],
-          },
-          {
-            title: '1.3 Location Information',
-            body: 'Because White Line provides chauffeur and ride-hailing services, location information is an important part of our Services. Depending on the features you use and the permissions you provide, we may collect precise location information, including:',
-            items: ['Pickup location', 'Drop-off location', 'Current or approximate device location', 'Vehicle location while a ride is in progress', 'Route and trip information', 'Location information associated with booking and dispatch activities'],
-            footer: 'Location information may be used to match passengers with available chauffeurs, facilitate pickups and drop-offs, monitor active trips, improve routing, provide customer support, and enhance the safety and reliability of our Services. You may be able to control certain location permissions through your device settings. However, disabling location services may affect your ability to use certain features of our Services.',
-          },
-          {
-            title: '1.4 Payment and Billing Information',
-            body: 'When you make a payment for our Services, we may collect information necessary to process and manage your transaction, such as:',
-            items: ['Billing name', 'Billing address', 'Payment method', 'Transaction amount', 'Transaction date and time', 'Payment status', 'Invoice and receipt information'],
-            footer: 'Credit and debit card information may be processed through third-party payment processors and certified payment gateways. White Line does not store complete payment card information on its own systems where such information can be securely processed by our authorized payment providers.',
-          },
-          {
-            title: '1.5 Corporate and B2B Information',
-            body: 'If you use our corporate transportation services or B2B portal, we may collect additional business-related information, including:',
-            items: ['Company name', 'Business address', 'Corporate account information', 'Authorized personal details', 'Employee or passenger information', 'Business email addresses', 'Billing and invoicing information', 'Corporate travel preferences', 'Booking and transportation history', 'Account administrators and authorized users'],
-            footer: 'Corporate customers are responsible for ensuring that they have the appropriate authority and permissions to provide personal information to White Line on behalf of their employees, customers, or other authorized passengers.',
-          },
-          {
-            title: '1.6 Communications and Support Information',
-            body: 'When you contact White Line, we may collect information contained in your communications, including:',
-            items: ['Emails', 'Customer support requests', 'Chat messages', 'Phone or other communications', 'Feedback', 'Complaints', 'Service-related inquiries', 'Information you voluntarily provide to our support team'],
-            footer: 'We use this information to respond to your requests, investigate issues, improve our Services, and maintain appropriate records of customer interactions.',
-          },
-          {
-            title: '1.7 Device and Technical Information',
-            body: 'When you access our website or applications, certain technical information may be collected automatically, including:',
-            items: ['IP address', 'Browser type and version', 'Operating system', 'Device type', 'Device identifiers', 'Language preferences', 'Time zone', 'Access dates and times', 'Referring and exit pages', 'Application usage information', 'Diagnostic and performance information'],
-            footer: 'This information helps us operate and improve our servers, troubleshoot, and enhance the overall performance and security of our Services.',
-          },
+          { title: 'Account details', body: 'Name, mobile number, email, sign-in method (phone OTP or Google). Provided by you.', items: [] },
+          { title: 'Booking details', body: 'Pickup and drop-off addresses, date and time, service, vehicle, number of passengers, flight number, notes. Provided by you.', items: [] },
+          { title: 'Guest details', body: 'Guest name and mobile number, when you book for someone else. Provided by the person booking.', items: [] },
+          { title: 'Location', body: 'Pickup and drop-off points; your device location only if you allow it.', items: [] },
+          { title: 'Payment details', body: 'Amount, payment status, transaction reference, card type and last digits. Collected by our payment provider.', items: [], footer: 'We do not collect your full card number. Card details are entered on our payment provider\'s secure page.' },
+          { title: 'Communications', body: 'Complaints, ratings, messages to support.', items: [] },
+          { title: 'Corporate client details', body: 'Company name, CR and VAT numbers, address, contact person, portal users, contracts, invoices, bank transfer receipts. Provided by the company.', items: [] },
+          { title: 'Technical data', body: 'Device type, app version, IP address, notification token, cookies on the website. Collected from your device or browser.', items: [] },
         ],
       },
       {
-        title: '2. How We Use Your Information',
-        body: 'We use the information we collect to provide, maintain, and improve our Services, and to fulfill our obligations to you. Specifically, we may use your information to:',
+        title: '3. Why We Use It and Our Legal Basis',
+        body: 'Under the PDPL, we rely on the following legal bases for each purpose:',
         subsections: [
           {
             title: '',
             body: '',
-            items: ['Process and manage your bookings and reservations', 'Dispatch and coordinate chauffeur services', 'Facilitate real-time trip tracking and navigation', 'Process payments and send invoices or receipts', 'Communicate with you about your bookings, account, or inquiries', 'Send service-related notifications and updates', 'Provide customer support and resolve disputes', 'Verify your identity and maintain account security', 'Comply with applicable laws and regulatory requirements', 'Detect, investigate, and prevent fraud or unauthorized activity', 'Improve the functionality, safety, and quality of our Services', 'Conduct internal analytics, research, and service development', 'Personalize your experience based on your preferences and usage history', 'Manage our corporate and B2B client relationships'],
+            items: [
+              'Create and manage your account — performance of our agreement with you.',
+              'Take, confirm, assign and carry out bookings, including sharing pickup details with your chauffeur — performance of our agreement with you.',
+              'Take payments, issue refunds and tax invoices — performance of our agreement; legal obligation (tax laws).',
+              'Send booking updates by SMS, email and app notifications — performance of our agreement with you.',
+              'Handle complaints, ratings and support requests — performance of our agreement; our legitimate interest in service quality.',
+              'Keep the Services secure and prevent fraud — our legitimate interest; legal obligation.',
+              'Meet legal, tax and regulatory requirements, and respond to authorities — legal obligation.',
+              'Send offers and promotions — your consent only; you can withdraw it at any time.',
+            ],
           },
         ],
       },
       {
-        title: '3. Sharing of Information',
-        body: 'We do not sell your personal information. We may share your information in the following limited circumstances:',
-        subsections: [
-          {
-            title: '3.1 With Chauffeurs and Service Partners',
-            body: 'We share relevant booking and contact information with the chauffeur assigned to your trip to facilitate pickup, navigation, and service delivery.',
-            items: [],
-          },
-          {
-            title: '3.2 With Third-Party Service Providers',
-            body: 'We engage trusted third-party vendors to assist in operating our platform, including payment processors, cloud infrastructure providers, communication platforms, mapping and navigation services, and customer support tools. These providers are contractually obligated to protect your information and use it only for the purposes we specify.',
-            items: [],
-          },
-          {
-            title: '3.3 With Corporate Account Administrators',
-            body: 'If your account is linked to a corporate or B2B account, the authorized administrator of that account may have access to your booking history, travel activity, and related billing information.',
-            items: [],
-          },
-          {
-            title: '3.4 For Legal Compliance and Safety',
-            body: 'We may disclose your information when required by law, court order, or governmental authority, or when we believe disclosure is necessary to protect the rights, property, or safety of White Line, our users, chauffeurs, or the public.',
-            items: [],
-          },
-          {
-            title: '3.5 Business Transfers',
-            body: 'In the event of a merger, acquisition, restructuring, or sale of assets, your information may be transferred as part of the transaction. We will notify you of any such change and ensure continued protection of your information.',
-            items: [],
-          },
-        ],
-      },
-      {
-        title: '4. Data Retention',
-        body: 'We retain your personal information for as long as necessary to provide our Services, comply with legal obligations, resolve disputes, and enforce our agreements. When your information is no longer required, we will securely delete or anonymize it in accordance with our data retention policies.',
-        subsections: [],
-      },
-      {
-        title: '5. Data Security',
-        body: 'We implement industry-standard technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. These measures include encryption of data in transit and at rest, access controls, and regular security assessments. While we take reasonable precautions, no method of transmission over the internet or electronic storage is completely secure.',
-        subsections: [],
-      },
-      {
-        title: '6. Your Rights and Choices',
-        body: 'Depending on your jurisdiction, you may have the following rights with respect to your personal information:',
+        title: '4. Who We Share It With',
+        body: 'We do not sell personal data. We share it only as needed:',
         subsections: [
           {
             title: '',
             body: '',
-            items: ['The right to access and receive a copy of the information we hold about you', 'The right to correct or update inaccurate or incomplete information', 'The right to request deletion of your personal information, subject to applicable legal requirements', 'The right to withdraw consent where processing is based on your consent', 'The right to restrict or object to certain processing activities', 'The right to data portability', 'The right to lodge a complaint with a relevant data protection authority'],
-            footer: 'To exercise any of these rights, please contact us using the details provided in Section 9. We will respond to your request in accordance with applicable data protection laws.',
+            items: [
+              'Your chauffeur: your name, mobile number, pickup and drop-off details for the assigned trip.',
+              'Service providers acting for us: cloud hosting (Google Cloud, data centre in Dammam, Saudi Arabia); app sign-in and notifications (Google Firebase); payments (Paymob); SMS and verification codes (Taqnyat); email (Google Workspace); maps and addresses (Google Maps). They may use the data only to provide their service to us.',
+              'Corporate account administrators: for trips booked under a corporate account.',
+              'Authorities: when the law or a competent authority requires it.',
+            ],
           },
         ],
       },
       {
-        title: '7. Cookies and Tracking Technologies',
-        body: 'Our website and applications may use cookies, web beacons, and similar tracking technologies to enhance functionality, analyze usage patterns, and personalize your experience. You may manage your cookie preferences through your browser settings or our cookie consent tool. Disabling certain cookies may limit some features of our Services.',
+        title: '5. Where Your Data Is Stored',
+        body: 'Our main systems and databases are hosted in Saudi Arabia. Some service providers above (for example sign-in, notifications and maps) may process limited data outside the Kingdom. Any such transfer is made only as permitted by the PDPL and the Regulation on Personal Data Transfer outside the Kingdom, and is limited to the minimum data needed.',
         subsections: [],
       },
       {
-        title: '8. Children\'s Privacy',
-        body: 'Our Services are not directed to individuals under the age of 18. We do not knowingly collect personal information from minors. If you believe we have inadvertently collected information from a minor, please contact us and we will promptly delete such information.',
-        subsections: [],
-      },
-      {
-        title: '9. Contact Us',
-        body: 'If you have any questions, concerns, or requests regarding this Privacy Policy or the handling of your personal information, please contact our Privacy Team at:',
+        title: '6. How Long We Keep It',
+        body: '',
         subsections: [
           {
             title: '',
             body: '',
-            items: ['White Line', 'Email: booking@whitelineglobal.com', 'Phone: +966 55 643 1546', 'Address: Riyadh, Kingdom of Saudi Arabia'],
+            items: [
+              'Account details: while your account is active, and deleted or anonymised after you delete your account, except records we must keep by law.',
+              'Bookings, payments and invoices: for the period required by Saudi tax and commercial record-keeping laws.',
+              'Complaints and support messages: for as long as needed to resolve them, and as required by law.',
+              'Location data from trips: only as long as needed for the trip and any related complaint.',
+            ],
+            footer: 'When data is no longer needed, we delete or anonymise it securely.',
           },
         ],
       },
       {
-        title: '10. Updates to This Policy',
-        body: 'We may update this Privacy Policy from time to time to reflect changes in our practices, legal requirements, or Service offerings. When we make material changes, we will notify you by updating the effective date at the top of this page and, where appropriate, providing additional notice through the application or email. Your continued use of our Services following such changes constitutes your acceptance of the updated policy.',
+        title: '7. Your Rights',
+        body: 'Under the PDPL you have the right to:',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'be informed about how your data is processed',
+              'access your data and obtain a copy of it',
+              'ask us to correct incomplete or inaccurate data',
+              'ask us to delete data we no longer need, subject to legal requirements',
+              'withdraw your consent where we rely on it',
+            ],
+            footer: 'To use these rights, email booking@whitelineglobal.com. We may verify your identity first, and will reply within the period set by the law. You can delete your account at any time from the app. If you are not satisfied with our reply, you can complain to the Saudi Data & AI Authority (SDAIA).',
+          },
+        ],
+      },
+      {
+        title: '8. Cookies on Our Website',
+        body: 'The website uses cookies in three groups, which you can choose in the cookie settings:',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'Essential: needed for the website to work; always on.',
+              'Analytics: help us understand how the website is used; only with your consent.',
+              'Functional: remember your choices, such as language; only with your consent.',
+            ],
+            footer: 'You can change your choice at any time from the cookie settings or your browser.',
+          },
+        ],
+      },
+      {
+        title: '9. Security',
+        body: 'We protect personal data with access controls, encryption in transit and limits on who can see it. If a breach affects your data and puts you at risk, we will inform you and the authorities as required by law.',
         subsections: [],
+      },
+      {
+        title: '10. Children',
+        body: 'The Services are not intended for anyone under 18, and we do not knowingly create accounts for them. A minor may travel only on a booking made by a responsible adult.',
+        subsections: [],
+      },
+      {
+        title: '11. Changes to This Policy',
+        body: 'We may update this Privacy Policy. We will publish the new version on our website and app with a new effective date, and notify you of important changes.',
+        subsections: [],
+      },
+      {
+        title: '12. Contact Us',
+        body: '',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: ['White Line — RHGA7630, King Abdulaziz Road, Al Muruj, Riyadh 12282, Saudi Arabia', 'Email: booking@whitelineglobal.com', 'Phone: +966 55 643 1546'],
+          },
+        ],
       },
     ],
   },
@@ -978,186 +979,207 @@ const en = {
     hero: {
       h1a: 'Terms',
       h1b: '& Conditions',
-      sub: 'Welcome to White Line. By accessing our platform, booking our executive transport services, or interacting with our digital applications, you agree to comply with and be bound by these Terms & Conditions. Please review them carefully before utilizing our services.',
+      sub: 'These Terms & Conditions govern your use of the White Line website, the White Line Passenger App, the White Line B2B Client Portal and the chauffeur services booked through them. By creating an account or making a booking, you agree to these Terms.',
     },
-    effectiveDate: 'Effective Date: August 17, 2026',
-    copyright: 'White Line. All rights reserved.',
-    intro: 'These Terms & Conditions ("Terms") constitute a legally binding agreement between you ("User," "you," or "your") and White Line Transportation ("White Line," "we," "us," or "our"). By accessing or using any part of our platform, mobile applications, corporate portals, or requesting any of our chauffeur or transportation services, you acknowledge that you have read, understood, and agree to be bound by these Terms. If you do not agree, please discontinue use immediately.',
+    effectiveDate: 'Last updated: December 2026',
+    copyright: 'White Line Set Establishment. All rights reserved.',
+    intro: 'These Terms & Conditions ("Terms") govern your use of the White Line website (whitelineglobal.com), the White Line Passenger App, the White Line B2B Client Portal and the chauffeur services booked through them (together, the "Services"). The Services are provided by White Line Set Establishment, Commercial Registration No. 7021315119, VAT No. 310835213800003, RHGA7630, King Abdulaziz Road, Al Muruj, Riyadh 12282, Kingdom of Saudi Arabia ("White Line", "we", "us"). By creating an account or making a booking, you agree to these Terms.',
     sections: [
       {
-        title: '1. Acceptance of Terms',
-        body: 'By creating an account, making a booking, or using any White Line service, you confirm that you are at least 18 years of age, have the legal capacity to enter into a binding agreement, and accept these Terms in full. If you are using our services on behalf of a company or organization, you represent that you have the authority to bind that entity to these Terms.',
-        subsections: [],
-      },
-      {
-        title: '2. Services Provided',
-        body: 'White Line offers premium chauffeur and executive transportation services, including but not limited to:',
+        title: '1. Eligibility and Accounts',
+        body: '',
         subsections: [
           {
             title: '',
             body: '',
-            items: ['Airport Transfer — Arrivals, departures, and flight-tracked pickups', 'One-Way Ride — Point-to-point urban transportation', 'Hourly Chauffeur — Dedicated driver service billed by the hour', 'City Trip — Intercity executive travel', 'Day Service — Full-day dedicated vehicle and driver'],
-            footer: 'All services are subject to availability, pricing, and the specific terms communicated at the time of booking. White Line reserves the right to modify, suspend, or discontinue any service at any time without prior notice.',
-          },
-        ],
-      },
-      {
-        title: '3. Service Terms',
-        body: 'This section explains how advance booking works, how and when a booking is confirmed, and when the service will be provided.',
-        subsections: [
-          {
-            title: '3.1 Booking Process',
-            body: 'Bookings may be made through our website, our mobile application, or by contacting our concierge team directly. Before you submit a booking, the fare for your selected trip and vehicle is calculated and displayed for your review, and you will be asked to complete payment through our secure payment gateway. We reserve the right to decline any booking request at our sole discretion.',
-            items: [],
-          },
-          {
-            title: '3.2 Advance Booking Requirements',
-            body: 'All bookings are made in advance for a scheduled date and time, subject to the following requirements:',
             items: [
-              'Minimum notice: the requested pickup time must be at least 2 hours from the time you make the booking, for every service type.',
-              'Airport Transfer: a valid flight number is required so that we can track your flight and schedule your pickup.',
-              'Hourly Chauffeur: bookings are made for a 2-hour minimum duration. For longer needs, please choose a Half Day or Full Day booking.',
-              'City Trip: available across Saudi Arabia.',
-              'One-Way Ride (city to city): pickup is from Riyadh, with destinations including Dammam, Al Khobar, Jeddah, Makkah, Madinah, Taif, Al Ahsa, Al Ula, Al Kharj, and Al Qasim.',
-              'Airport Transfers are available at Riyadh, Jeddah, Dammam, and Madinah airports.',
+              'You must be at least 18 years old to create an account or make a booking. A minor may travel only on a booking made by a parent, guardian or responsible adult.',
+              'You must give accurate details (name, mobile number, email) and keep them up to date. You are responsible for all activity on your account and for keeping your login secure.',
+              'You can delete your account at any time from the app. Records we must keep by law (such as invoices) are kept as described in the Privacy Policy.',
+              'We may suspend or close an account that breaks these Terms, misuses the Services or provides false information.',
             ],
-            footer: 'All bookings remain subject to vehicle and chauffeur availability.',
-          },
-          {
-            title: '3.3 Booking Confirmation',
-            body: 'After you submit a booking, we will record your request and our team will review it. Your booking is confirmed only when you receive a confirmation from White Line at the email address you provided. Until then, your request is treated as pending. You can follow the status of your booking at any time under My Journeys, where it progresses through Awaiting Driver, Driver Assigned, and Confirmed. If you have not received a confirmation and your pickup time is approaching, please contact us using the details in Section 13.',
-            items: [],
-          },
-          {
-            title: '3.4 When the Service Will Be Provided',
-            body: 'Once your booking is confirmed, White Line will provide the service on the date and time and at the pickup location stated in your booking. A chauffeur and vehicle are assigned to your booking by our operations team, and you can follow the progress of your trip under My Journeys as it moves through Driver Assigned, En Route, Driver Arrived, and In Progress. The service ends when you reach your destination or when the booked duration is completed. Additional waiting time, route changes, or extra stops are handled as described in Section 4.1.',
-            items: [],
-          },
-          {
-            title: '3.5 Accuracy of Information',
-            body: 'You are responsible for providing accurate and complete information when making a booking, including pickup and drop-off locations, travel dates, passenger count, and any special requirements. White Line shall not be liable for service failures resulting from inaccurate information provided by the user.',
-            items: [],
-          },
-          {
-            title: '3.6 Booking Modifications',
-            body: 'Modifications to confirmed bookings must be requested by contacting support. Changes are subject to availability and may result in fare adjustments. White Line will communicate any pricing changes transparently before they are applied.',
-            items: [],
           },
         ],
       },
       {
-        title: '4. Pricing & Payment',
-        body: '',
+        title: '2. Our Services',
+        body: 'White Line provides pre-booked chauffeur services in Saudi Arabia:',
         subsections: [
           {
-            title: '4.1 Fares',
-            body: 'All fares are quoted in the applicable local currency and are inclusive of applicable taxes unless otherwise stated. Quoted fares include standard route charges and, where specified, airport fees and tolls. Waiting time charges, route deviations, or additional stops may result in supplementary charges communicated to the user.',
-            items: [],
-          },
-          {
-            title: '4.2 Payment Methods',
-            body: 'White Line accepts payments through approved methods including credit and debit cards, digital wallets, and corporate invoicing for authorized accounts. Accepted payment methods include Visa, Mastercard, mada, and Apple Pay, processed through our secure payment gateway. Payment is due at the time of booking or as otherwise agreed for corporate accounts.',
-            items: [],
-          },
-          {
-            title: '4.3 Corporate & B2B Billing',
-            body: 'Approved corporate clients may be issued monthly invoices in accordance with their account agreements. Corporate accounts are subject to credit limits and payment terms outlined in their individual service agreements.',
-            items: [],
+            title: '',
+            body: '',
+            items: [
+              'Airport Transfer — pickup from or drop-off at an airport. A valid flight number is required for arrivals.',
+              'City Trip — point-to-point travel within a city.',
+              'City to City — travel between cities, starting from Riyadh.',
+              'Hourly Chauffeur — a chauffeur and vehicle by the hour, minimum 2 hours.',
+              'Day Service — a dedicated chauffeur and vehicle for Half Day (4 hours) or Full Day (8 hours).',
+            ],
+            footer: 'Available cities, airports and service types are shown in the app and on the website at the time of booking, and may change.',
           },
         ],
       },
       {
-        title: '5. Cancellation & Refund Policy',
+        title: '3. Bookings',
         body: '',
         subsections: [
           {
-            title: '5.1 User Cancellations',
-            body: 'Cancellation fees are applied based on notice given before the scheduled pickup time:',
+            title: '',
+            body: '',
+            items: [
+              'All bookings are made in advance for a set date and time. The pickup time must be at least 2 hours after the time of booking.',
+              'You choose a vehicle class and vehicle. Vehicle images are examples; we may provide a vehicle of the same class and similar quality.',
+              'Passenger and luggage limits are shown for each vehicle and must be followed for safety. A chauffeur may refuse to start a trip if they are exceeded.',
+              'A booking is confirmed once payment is successful and it appears as confirmed in the app, followed by a confirmation by email or notification. You can follow its status in Booking History.',
+            ],
+          },
+          {
+            title: 'Booking for someone else',
+            body: 'You may book for a guest. You must give the guest\'s correct name and mobile number, have their agreement to share them with us, and make sure the guest follows these Terms. You remain responsible for the booking and payment.',
+            items: [],
+          },
+          {
+            title: '',
+            body: '',
+            items: ['Changes to a confirmed booking must be requested through customer support and depend on availability. Any price change will be shown to you before it is applied.'],
+          },
+        ],
+      },
+      {
+        title: '4. Prices and Payment',
+        body: '',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'The price shown before you pay is the total price for the trip, including 15% VAT. It covers the route, the included waiting time and tolls and parking, as listed under "What\'s Included" for your booking.',
+              'Extra waiting time, extra stops or changes to the route requested during the trip may be charged at our published rates. We will tell you before applying them.',
+              'B2C bookings are paid in full at the time of booking by card (Visa, Mastercard, mada or Apple Pay) through our licensed payment provider. White Line does not store your full card details.',
+              'A tax invoice for each paid booking is available in the app.',
+            ],
+          },
+        ],
+      },
+      {
+        title: '5. Cancellation and Refunds',
+        body: 'You can cancel a booking in the app before the cancellation cutoff shown in the app. Cancellations after that point must be requested through customer support.',
+        subsections: [
+          {
+            title: '',
+            body: 'Refunds depend on how long before the pickup time you cancel:',
             items: (_cutoff: number) => [
-              'More than 4 hours before pickup — eligible for a 100% full refund.',
-              '2 to 4 hours before pickup — eligible for a 50% partial refund.',
-              'Less than 2 hours before pickup — no refund (non-refundable notice period).',
-              'No-show or cancellation after the service has started — full fare will be charged.',
+              'More than 4 hours before pickup — 100% of the fare.',
+              '2 to 4 hours before pickup — 50% of the fare.',
+              'Less than 2 hours before pickup — no refund.',
+              'No-show, or after the trip has started — no refund; the full fare is charged.',
             ],
           },
           {
-            title: '5.2 White Line Cancellations',
-            body: 'In rare circumstances where White Line must cancel a confirmed booking due to operational constraints, force majeure, or safety concerns, we will notify the user as soon as possible and offer either a full refund or rebooking at no additional charge.',
-            items: [],
-          },
-          {
-            title: '5.3 Refunds',
-            body: 'Eligible refunds will be processed to the original payment method within 7 business days, subject to the policies of the relevant payment provider. White Line is not responsible for delays caused by third-party payment processors.',
-            items: [],
-          },
-        ],
-      },
-      {
-        title: '6. User Conduct & Responsibilities',
-        body: 'When using White Line services, you agree to:',
-        subsections: [
-          {
             title: '',
             body: '',
-            items: ['Treat all White Line chauffeurs and staff with dignity and respect', 'Not engage in any illegal, abusive, or threatening behavior inside or outside the vehicle', 'Not consume alcohol or controlled substances inside the vehicle unless explicitly permitted', 'Not smoke or vape inside any White Line vehicle', 'Ensure all passengers in your booking comply with these conduct standards', 'Compensate White Line for any damage caused to the vehicle by you or your party', 'Comply with all applicable laws, regulations, and local ordinances during your journey'],
-            footer: 'White Line reserves the right to terminate a journey and refuse future service to any user who violates these conduct standards.',
+            items: [
+              'If White Line cancels a confirmed booking (for example for operational, safety or force majeure reasons), we will tell you as soon as possible and offer a full refund or a new booking at no extra cost.',
+              'Refunds are made to the original payment method within 7 business days of approval. Your bank may take longer to show the amount.',
+            ],
           },
         ],
       },
       {
-        title: '7. Chauffeur Conduct & Standards',
-        body: 'All White Line chauffeurs are professionally trained, background-checked, and held to strict service standards. Our chauffeurs are committed to punctuality, discretion, and delivering a premium passenger experience. White Line continuously monitors chauffeur performance through passenger feedback and internal quality reviews.',
-        subsections: [],
-      },
-      {
-        title: '8. Limitation of Liability',
+        title: '6. Corporate (B2B) Clients',
         body: '',
         subsections: [
           {
-            title: '8.1 Service Disruptions',
-            body: 'White Line shall not be liable for delays, cancellations, or service interruptions caused by circumstances beyond our reasonable control, including but not limited to traffic conditions, road closures, severe weather, acts of God, or third-party service failures.',
-            items: [],
-          },
-          {
-            title: '8.2 Indirect Damages',
-            body: 'To the fullest extent permitted by applicable law, White Line shall not be liable for any indirect, incidental, consequential, or punitive damages arising from your use of our services, including loss of business opportunities, missed flights or appointments, or similar consequential losses.',
-            items: [],
-          },
-          {
-            title: '8.3 Maximum Liability',
-            body: "White Line's total liability to you for any claim arising from or related to our services shall not exceed the amount paid by you for the specific booking giving rise to the claim.",
-            items: [],
+            title: '',
+            body: '',
+            items: [
+              'Companies can apply for a corporate account through the B2B Client Portal. White Line may approve or reject an application.',
+              'Corporate services are provided under a signed contract. Where that contract differs from these Terms, the contract applies.',
+              'Corporate clients submit service requests in the portal. A request is binding only once White Line approves it.',
+              'Invoices are issued in the portal and are payable by card in the portal or by bank transfer to the account shown there, by the due date on the invoice.',
+              'The company is responsible for its portal users and for the accuracy of passenger details it provides.',
+            ],
           },
         ],
       },
       {
-        title: '9. Intellectual Property',
-        body: 'All content on the White Line platform, including but not limited to logos, trademarks, design elements, text, images, and software, is the exclusive property of White Line Transportation and is protected by applicable intellectual property laws. You may not reproduce, distribute, or create derivative works from any White Line content without express written permission.',
-        subsections: [],
-      },
-      {
-        title: '10. Privacy',
-        body: 'Your use of White Line services is also governed by our Privacy Policy, which is incorporated into these Terms by reference. By using our services, you consent to the collection, use, and sharing of your information as described in the Privacy Policy.',
-        subsections: [],
-      },
-      {
-        title: '11. Governing Law & Dispute Resolution',
-        body: 'These Terms shall be governed by and construed in accordance with the laws of the Kingdom of Saudi Arabia. Any dispute arising out of or in connection with these Terms shall first be subject to good-faith negotiation. If unresolved, disputes shall be submitted to the competent courts of Riyadh, Kingdom of Saudi Arabia.',
-        subsections: [],
-      },
-      {
-        title: '12. Amendments',
-        body: 'White Line reserves the right to update or modify these Terms at any time. Changes will be communicated by updating the effective date at the top of this page. Your continued use of our services following any amendment constitutes your acceptance of the revised Terms.',
-        subsections: [],
-      },
-      {
-        title: '13. Contact Us',
-        body: 'If you have any questions or concerns regarding these Terms & Conditions, please contact us at:',
+        title: '7. Your Responsibilities',
+        body: 'You and everyone travelling on your booking must:',
         subsections: [
           {
             title: '',
             body: '',
-            items: ['White Line', 'Email: booking@whitelineglobal.com', 'Phone: +966 55 643 1546', 'Address: Riyadh, Kingdom of Saudi Arabia'],
+            items: [
+              'be ready at the pickup point at the booked time',
+              'treat chauffeurs and staff with respect',
+              'wear seat belts and follow the chauffeur\'s safety instructions',
+              'not smoke, vape, or bring alcohol or illegal substances into the vehicle',
+              'not carry prohibited or dangerous items',
+              'follow the laws of Saudi Arabia during the trip',
+            ],
+            footer: 'You are responsible for damage to the vehicle caused by you or your passengers, beyond normal use, including cleaning costs. A chauffeur may end a trip, without refund, if a passenger\'s behaviour puts safety at risk.',
+          },
+        ],
+      },
+      {
+        title: '8. Lost Items',
+        body: 'Please check the vehicle before leaving. Report lost items to customer support as soon as possible; we will try to find and return them but are not responsible for items left in the vehicle.',
+        subsections: [],
+      },
+      {
+        title: '9. Ratings and Complaints',
+        body: 'After a trip you can rate your chauffeur in the app. You can raise a complaint about a booking in the app, the B2B Portal or through customer support. We review every complaint and aim to reply as soon as possible.',
+        subsections: [],
+      },
+      {
+        title: '10. Liability',
+        body: '',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'We will provide the Services with reasonable care and skill.',
+              'We are not responsible for delays or cancellations caused by events outside our reasonable control, such as traffic, road closures, weather, flight delays or government restrictions.',
+              'We are not liable for indirect losses, such as missed flights, meetings or business opportunities, unless the law requires otherwise.',
+              'Our total liability for any claim about a booking is limited to the amount paid for that booking, except where the law does not allow such a limit.',
+            ],
+          },
+        ],
+      },
+      {
+        title: '11. Website, App and Content',
+        body: 'The White Line name, logo, website, apps and their content belong to White Line. You may use them only to book and manage our Services. You must not copy, misuse or try to interfere with them.',
+        subsections: [],
+      },
+      {
+        title: '12. Privacy',
+        body: 'We process your personal data as described in our Privacy Policy, which forms part of these Terms.',
+        subsections: [],
+      },
+      {
+        title: '13. Changes to These Terms',
+        body: 'We may update these Terms. We will publish the new version on our website and app with a new effective date, and notify you of important changes. Bookings already confirmed follow the Terms in force when they were made.',
+        subsections: [],
+      },
+      {
+        title: '14. Governing Law',
+        body: 'These Terms are governed by the laws of the Kingdom of Saudi Arabia. Any dispute will first be discussed with us in good faith; if not resolved, it will be referred to the competent courts in Riyadh.',
+        subsections: [],
+      },
+      {
+        title: '15. Contact Us',
+        body: '',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'White Line — RHGA7630, King Abdulaziz Road, Al Muruj, Riyadh 12282, Saudi Arabia',
+              'Email: booking@whitelineglobal.com',
+              'Phone: +966 55 643 1546',
+              'Customer support: Saturday to Thursday, 9:30 AM – 5:30 PM',
+            ],
           },
         ],
       },
@@ -2136,40 +2158,149 @@ const ar: typeof en = {
     hero: {
       h1a: 'الخصوصية',
       h1b: 'سياسة',
-      sub: 'في وايت لاين، نُولي خصوصيتك أهمية قصوى ونلتزم بحماية معلوماتك الشخصية والمهنية التي تعهد بها إلينا. توضح سياسة الخصوصية هذه كيفية جمعنا لبياناتك واستخدامها والإفصاح عنها وحمايتها عند تعاملك مع منصاتنا وتطبيقاتنا وخدمات النقل الفاخرة.',
+      sub: 'توضّح سياسة الخصوصية هذه كيفية جمع وايت لاين لبياناتك الشخصية واستخدامها ومشاركتها وحمايتها عند استخدامك لموقعنا الإلكتروني وتطبيق الركاب وبوابة العملاء التجارية (B2B) وخدمات السائق الخاص، بموجب نظام حماية البيانات الشخصية السعودي (PDPL).',
     },
-    effectiveDate: 'تاريخ السريان: 17 أغسطس 2026',
-    copyright: 'وايت لاين. جميع الحقوق محفوظة.',
-    intro: 'في وايت لاين، نلتزم بحماية خصوصيتك وصون المعلومات الشخصية والمهنية التي تعهد بها إلينا. تشرح سياسة الخصوصية هذه كيفية جمعنا لمعلوماتك واستخدامها ومعالجتها وتخزينها والإفصاح عنها وحمايتها عند وصولك إلى خدماتنا أو استخدامها، بما يشمل الموقع الإلكتروني والتطبيقات ومنصات B2B وخدمات التوصيل الفاخرة.',
+    effectiveDate: 'آخر تحديث: ديسمبر 2026',
+    copyright: 'مؤسسة وايت لاين سيت. جميع الحقوق محفوظة.',
+    intro: 'توضّح سياسة الخصوصية هذه كيفية جمع وايت لاين لبياناتك الشخصية واستخدامها ومشاركتها وحمايتها عند استخدامك لموقعنا الإلكتروني (whitelineglobal.com)، وتطبيق الركاب الخاص بوايت لاين، وبوابة العملاء التجارية (B2B)، وخدمات السائق الخاص لدينا. وقد صدرت هذه السياسة بموجب نظام حماية البيانات الشخصية السعودي (PDPL) ولوائحه التنفيذية.',
     sections: [
       {
-        title: '1. المعلومات التي نجمعها',
-        body: 'قد نجمع فئات مختلفة من المعلومات وفقاً لطريقة تفاعلك مع وايت لاين، بما يشمل إنشاء الحساب وحجز الرحلات وطلب الدعم واستخدام الموقع أو التطبيق.',
+        title: '1. من نحن',
+        body: 'الجهة المتحكمة في البيانات هي مؤسسة وايت لاين سيت (White Line Set Establishment)، السجل التجاري رقم 7021315119، الرقم الوطني للعنوان RHGA7630، طريق الملك عبدالعزيز، حي المروج، الرياض 12282، المملكة العربية السعودية ("وايت لاين"، "نحن"). جهة التواصل الخاصة بالخصوصية: booking@whitelineglobal.com · ‎+966 55 643 1546.',
+        subsections: [],
+      },
+      {
+        title: '2. البيانات الشخصية التي نجمعها',
+        body: '',
         subsections: [
-          { title: '1.1 المعلومات الشخصية', body: 'عند إنشاء حساب أو إجراء حجز أو التفاعل مع خدماتنا، قد نجمع:', items: ['الاسم الكامل', 'عنوان البريد الإلكتروني', 'رقم الهاتف', 'العنوان السكني أو التجاري', 'بيانات تسجيل الدخول وملف الحساب', 'تاريخ الميلاد أو معلومات التحقق من الهوية', 'تفضيلات التواصل', 'المعلومات المقدمة عند التواصل مع خدمة العملاء'] },
-          { title: '1.2 معلومات الحجز والنقل', body: 'لتقديم خدمات النقل، قد نجمع:', items: ['مواقع الاستلام والتسليم', 'أوقات الاستلام والتسليم', 'تواريخ السفر', 'سجل الحجوزات', 'معلومات الركاب', 'عدد الركاب', 'طلبات النقل الخاصة', 'تفضيلات السائق أو المركبة', 'معلومات الرحلة الجوية عند الطلب', 'تعليمات إضافية أثناء الحجز', 'معلومات الإلغاء أو التعديل أو النزاعات'] },
-          { title: '1.3 معلومات الموقع الجغرافي', body: 'نظراً لطبيعة خدمات التوصيل، تُعدّ معلومات الموقع جزءاً أساسياً من خدماتنا. قد نجمع:', items: ['موقع الاستلام', 'موقع التسليم', 'الموقع التقريبي للجهاز', 'موقع المركبة أثناء الرحلة', 'معلومات المسار والرحلة', 'معلومات الموقع المرتبطة بالحجز والإرسال'], footer: 'قد تُستخدم معلومات الموقع لمطابقة الركاب مع السائقين وتحسين التوجيه وتعزيز سلامة الخدمة. يمكنك التحكم في أذونات الموقع عبر إعدادات جهازك.' },
-          { title: '1.4 معلومات الدفع والفواتير', body: 'عند إجراء الدفع، قد نجمع:', items: ['اسم الفاتورة', 'عنوان الفاتورة', 'طريقة الدفع', 'مبلغ المعاملة', 'تاريخ ووقت المعاملة', 'حالة الدفع', 'الفواتير والإيصالات'], footer: 'قد تُعالج معلومات البطاقة عبر مزودي دفع خارجيين معتمدين. لا تخزّن وايت لاين بيانات البطاقة الكاملة على أنظمتها الخاصة.' },
-          { title: '1.5 معلومات الشركات وB2B', body: 'إذا كنت تستخدم خدماتنا المؤسسية، قد نجمع:', items: ['اسم الشركة', 'عنوان العمل', 'معلومات الحساب المؤسسي', 'بيانات الشخص المفوض', 'معلومات الموظفين أو الركاب', 'عناوين البريد الإلكتروني التجارية', 'معلومات الفواتير', 'تفضيلات السفر المؤسسي', 'سجل الحجوزات', 'المسؤولون والمستخدمون المعتمدون'], footer: 'يتحمل العملاء المؤسسيون مسؤولية الحصول على الصلاحيات اللازمة لمشاركة بيانات موظفيهم مع وايت لاين.' },
-          { title: '1.6 معلومات التواصل والدعم', body: 'عند تواصلك مع وايت لاين، قد نجمع:', items: ['الرسائل الإلكترونية', 'طلبات الدعم', 'رسائل الدردشة', 'المكالمات الهاتفية', 'الملاحظات والشكاوى', 'الاستفسارات المتعلقة بالخدمة', 'المعلومات التي تقدمها طوعاً لفريق الدعم'], footer: 'نستخدم هذه المعلومات للرد على طلباتك والتحقيق في المشكلات وتحسين الخدمات.' },
-          { title: '1.7 معلومات الجهاز والتقنية', body: 'عند استخدام الموقع أو التطبيق، قد يُجمع تلقائياً:', items: ['عنوان IP', 'نوع وإصدار المتصفح', 'نظام التشغيل', 'نوع الجهاز', 'معرّفات الجهاز', 'تفضيلات اللغة', 'المنطقة الزمنية', 'تواريخ وأوقات الوصول', 'الصفحات المرجعية وصفحات الخروج', 'معلومات استخدام التطبيق', 'معلومات التشخيص والأداء'], footer: 'تساعدنا هذه المعلومات في تشغيل خوادمنا وتحسين أداء وأمن خدماتنا.' },
+          { title: 'بيانات الحساب', body: 'الاسم ورقم الجوال والبريد الإلكتروني وطريقة تسجيل الدخول (رمز التحقق عبر الهاتف أو حساب جوجل). تُقدَّم منك.', items: [] },
+          { title: 'بيانات الحجز', body: 'عناوين الاستلام والتسليم، والتاريخ والوقت، ونوع الخدمة، والمركبة، وعدد الركاب، ورقم الرحلة الجوية، والملاحظات. تُقدَّم منك.', items: [] },
+          { title: 'بيانات الضيف', body: 'اسم الضيف ورقم جواله، عند الحجز لشخص آخر. تُقدَّم من الشخص الذي يجري الحجز.', items: [] },
+          { title: 'الموقع الجغرافي', body: 'نقاط الاستلام والتسليم؛ وموقع جهازك فقط في حال سماحك بذلك.', items: [] },
+          { title: 'بيانات الدفع', body: 'المبلغ، وحالة الدفع، ومرجع المعاملة، ونوع البطاقة وآخر أرقامها. تُجمع من مزود الدفع لدينا.', items: [], footer: 'لا نجمع رقم بطاقتك الكامل. تُدخَل بيانات البطاقة عبر الصفحة الآمنة لمزود الدفع.' },
+          { title: 'التواصل', body: 'الشكاوى والتقييمات والرسائل الموجهة إلى الدعم.', items: [] },
+          { title: 'بيانات العميل المؤسسي', body: 'اسم الشركة، وأرقام السجل التجاري والرقم الضريبي، والعنوان، وبيانات مسؤول التواصل، ومستخدمي البوابة، والعقود، والفواتير، وإيصالات التحويل البنكي. تُقدَّم من الشركة.', items: [] },
+          { title: 'البيانات التقنية', body: 'نوع الجهاز، وإصدار التطبيق، وعنوان IP، ورمز الإشعارات، وملفات تعريف الارتباط على الموقع. تُجمع من جهازك أو متصفحك.', items: [] },
         ],
       },
-      { title: '2. كيف نستخدم معلوماتك', body: 'نستخدم المعلومات التي نجمعها لتقديم خدماتنا وصيانتها وتحسينها، بما يشمل:', subsections: [{ title: '', body: '', items: ['معالجة وإدارة الحجوزات', 'إرسال وتنسيق خدمات السائق', 'تتبع الرحلات في الوقت الفعلي', 'معالجة المدفوعات وإرسال الإيصالات', 'التواصل بشأن الحجوزات والحساب', 'إرسال إشعارات الخدمة', 'تقديم دعم العملاء وحل النزاعات', 'التحقق من الهوية وأمان الحساب', 'الامتثال للمتطلبات القانونية', 'الكشف عن الاحتيال ومنعه', 'تحسين وظائف الخدمات وجودتها', 'إجراء التحليلات الداخلية وتطوير الخدمات', 'تخصيص تجربتك وفق تفضيلاتك', 'إدارة العلاقات مع العملاء المؤسسيين'] }] },
-      { title: '3. مشاركة المعلومات', body: 'لا نبيع معلوماتك الشخصية. قد نشارك معلوماتك في الحالات المحدودة التالية:', subsections: [
-        { title: '3.1 مع السائقين وشركاء الخدمة', body: 'نشارك معلومات الحجز والتواصل الضرورية مع السائق المعين لرحلتك لتسهيل الاستلام والتوصيل.', items: [] },
-        { title: '3.2 مع مزودي الخدمات الخارجيين', body: 'نتعاون مع جهات خارجية موثوقة لتشغيل منصتنا، بما يشمل معالجة المدفوعات والبنية التحتية السحابية وخدمات التواصل والخرائط. هذه الجهات ملزمة تعاقدياً بحماية معلوماتك.', items: [] },
-        { title: '3.3 مع مسؤولي الحسابات المؤسسية', body: 'إذا كان حسابك مرتبطاً بحساب مؤسسي، يحق للمسؤول المعتمد الاطلاع على سجل حجوزاتك ونشاط سفرك وبيانات الفواتير.', items: [] },
-        { title: '3.4 للامتثال القانوني والسلامة', body: 'قد نكشف عن معلوماتك عند الاقتضاء القانوني أو لحماية حقوق وسلامة وايت لاين ومستخدميها وسائقيها والعامة.', items: [] },
-        { title: '3.5 عمليات نقل الأعمال', body: 'في حالة الاندماج أو الاستحواذ أو بيع الأصول، قد تُنقل معلوماتك كجزء من الصفقة مع ضمان استمرار حمايتها.', items: [] },
-      ]},
-      { title: '4. الاحتفاظ بالبيانات', body: 'نحتفظ بمعلوماتك الشخصية طالما كان ذلك ضرورياً لتقديم خدماتنا والامتثال للالتزامات القانونية وحل النزاعات وإنفاذ اتفاقياتنا. عند انتهاء الحاجة إليها، نقوم بحذفها أو إخفاء هويتها بأمان.', subsections: [] },
-      { title: '5. أمان البيانات', body: 'نطبّق تدابير تقنية وتنظيمية وفق أفضل المعايير الصناعية لحماية معلوماتك من الوصول غير المصرح به أو التغيير أو الإفصاح أو التدمير، بما يشمل تشفير البيانات أثناء النقل وفي وضع الراحة وضوابط الوصول وتقييمات الأمان الدورية.', subsections: [] },
-      { title: '6. حقوقك وخياراتك', body: 'وفقاً لولايتك القضائية، قد تتمتع بالحقوق التالية:', subsections: [{ title: '', body: '', items: ['الحق في الوصول إلى نسخة من معلوماتك', 'الحق في تصحيح المعلومات غير الدقيقة', 'الحق في طلب حذف بياناتك وفق المتطلبات القانونية', 'الحق في سحب موافقتك', 'الحق في تقييد المعالجة أو الاعتراض عليها', 'الحق في نقل البيانات', 'الحق في تقديم شكوى إلى هيئة حماية البيانات'], footer: 'للممارسة أي من هذه الحقوق، يرجى التواصل معنا عبر التفاصيل الواردة في القسم التاسع.' }] },
-      { title: '7. ملفات تعريف الارتباط وتقنيات التتبع', body: 'قد يستخدم موقعنا وتطبيقاتنا ملفات تعريف الارتباط وإشارات الويب وتقنيات التتبع المماثلة لتعزيز الوظائف وتحليل أنماط الاستخدام وتخصيص تجربتك. يمكنك إدارة تفضيلات ملفات تعريف الارتباط من خلال إعدادات متصفحك.', subsections: [] },
-      { title: '8. خصوصية الأطفال', body: 'خدماتنا غير موجهة للأفراد دون سن 18 عاماً. إذا اعتقدت أننا جمعنا معلومات من قاصر عن غير قصد، يرجى التواصل معنا وسنحذف هذه المعلومات فوراً.', subsections: [] },
-      { title: '9. تواصل معنا', body: 'إذا كانت لديك أسئلة أو مخاوف أو طلبات تتعلق بسياسة الخصوصية أو التعامل مع معلوماتك الشخصية، يرجى التواصل مع فريق الخصوصية لدينا:', subsections: [{ title: '', body: '', items: ['White Line', 'البريد الإلكتروني: booking@whitelineglobal.com', 'الهاتف: 7770 311 56 966+', 'العنوان: الرياض، المملكة العربية السعودية'] }] },
-      { title: '10. تحديثات هذه السياسة', body: 'قد نُحدّث سياسة الخصوصية هذه بشكل دوري لتعكس التغييرات في ممارساتنا أو المتطلبات القانونية أو عروض الخدمات. عند إجراء تغييرات جوهرية، سنُخطرك بتحديث تاريخ السريان وتقديم إشعار إضافي حسب الاقتضاء. استمرارك في استخدام خدماتنا بعد هذه التغييرات يُعدّ قبولاً للسياسة المحدّثة.', subsections: [] },
+      {
+        title: '3. أسباب استخدامنا للبيانات وأساسها القانوني',
+        body: 'نعتمد بموجب نظام حماية البيانات الشخصية (PDPL) على الأسس القانونية التالية لكل غرض:',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'إنشاء حسابك وإدارته — تنفيذ اتفاقيتنا معك.',
+              'استلام وتأكيد وتخصيص وتنفيذ الحجوزات، بما يشمل مشاركة تفاصيل الاستلام مع السائق — تنفيذ اتفاقيتنا معك.',
+              'تحصيل المدفوعات وإصدار المبالغ المستردة والفواتير الضريبية — تنفيذ الاتفاقية؛ التزام قانوني (القوانين الضريبية).',
+              'إرسال تحديثات الحجز عبر الرسائل النصية والبريد الإلكتروني وإشعارات التطبيق — تنفيذ اتفاقيتنا معك.',
+              'معالجة الشكاوى والتقييمات وطلبات الدعم — تنفيذ الاتفاقية؛ مصلحتنا المشروعة في جودة الخدمة.',
+              'الحفاظ على أمان الخدمات ومنع الاحتيال — مصلحتنا المشروعة؛ التزام قانوني.',
+              'الامتثال للمتطلبات القانونية والضريبية والتنظيمية، والرد على الجهات الرسمية — التزام قانوني.',
+              'إرسال العروض والتسويق — بموافقتك فقط؛ ويمكنك سحبها في أي وقت.',
+            ],
+          },
+        ],
+      },
+      {
+        title: '4. مع من نشارك بياناتك',
+        body: 'لا نبيع البيانات الشخصية. نشاركها فقط عند الحاجة:',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'سائقك: اسمك ورقم جوالك وتفاصيل الاستلام والتسليم الخاصة بالرحلة المخصصة لك.',
+              'مزودو الخدمات الذين يعملون لصالحنا: الاستضافة السحابية (Google Cloud، مركز بيانات في الدمام، المملكة العربية السعودية)؛ تسجيل الدخول والإشعارات في التطبيق (Google Firebase)؛ المدفوعات (Paymob)؛ الرسائل النصية ورموز التحقق (Taqnyat)؛ البريد الإلكتروني (Google Workspace)؛ الخرائط والعناوين (خرائط جوجل). ولا يجوز لها استخدام البيانات إلا لتقديم خدمتها لنا.',
+              'مسؤولو الحسابات المؤسسية: للرحلات المحجوزة ضمن حساب مؤسسي.',
+              'الجهات الرسمية: عند اقتضاء القانون أو طلب جهة مختصة ذلك.',
+            ],
+          },
+        ],
+      },
+      {
+        title: '5. أين تُخزَّن بياناتك',
+        body: 'تُستضاف أنظمتنا وقواعد بياناتنا الرئيسية داخل المملكة العربية السعودية. قد يعالج بعض مزودي الخدمة المذكورين أعلاه (مثل خدمات تسجيل الدخول والإشعارات والخرائط) بيانات محدودة خارج المملكة. ويتم أي نقل من هذا القبيل وفقاً لما يسمح به نظام حماية البيانات الشخصية ولائحة نقل البيانات الشخصية خارج المملكة، وبما لا يتجاوز الحد الأدنى من البيانات اللازمة.',
+        subsections: [],
+      },
+      {
+        title: '6. مدة الاحتفاظ بالبيانات',
+        body: '',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'بيانات الحساب: طوال فترة نشاط حسابك، وتُحذف أو تُجهَّل بعد حذف حسابك، باستثناء السجلات التي يلزمنا القانون بحفظها.',
+              'الحجوزات والمدفوعات والفواتير: للمدة التي تقتضيها أنظمة حفظ السجلات الضريبية والتجارية في المملكة.',
+              'الشكاوى ورسائل الدعم: طوال المدة اللازمة لحلها، ووفقاً لما يقتضيه القانون.',
+              'بيانات الموقع من الرحلات: فقط للمدة اللازمة للرحلة وأي شكوى متعلقة بها.',
+            ],
+            footer: 'عندما لا تعود البيانات لازمة، نقوم بحذفها أو إخفاء هويتها بشكل آمن.',
+          },
+        ],
+      },
+      {
+        title: '7. حقوقك',
+        body: 'بموجب نظام حماية البيانات الشخصية، يحق لك:',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'أن تُبلَّغ بكيفية معالجة بياناتك',
+              'الوصول إلى بياناتك والحصول على نسخة منها',
+              'أن تطلب منا تصحيح البيانات غير المكتملة أو غير الدقيقة',
+              'أن تطلب منا حذف البيانات التي لم نعد بحاجة إليها، وفقاً للمتطلبات القانونية',
+              'سحب موافقتك متى اعتمدنا عليها',
+            ],
+            footer: 'لممارسة هذه الحقوق، راسلنا عبر booking@whitelineglobal.com. قد نتحقق من هويتك أولاً، وسنرد خلال المدة التي يحددها القانون. يمكنك حذف حسابك في أي وقت من التطبيق. وإذا لم تكن راضياً عن ردنا، يمكنك تقديم شكوى إلى الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا).',
+          },
+        ],
+      },
+      {
+        title: '8. ملفات تعريف الارتباط على موقعنا',
+        body: 'يستخدم الموقع ملفات تعريف الارتباط ضمن ثلاث فئات، يمكنك اختيارها من إعدادات ملفات تعريف الارتباط:',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'ضرورية: لازمة لعمل الموقع، وتكون مفعّلة دائماً.',
+              'تحليلية: تساعدنا على فهم كيفية استخدام الموقع؛ تُفعَّل بموافقتك فقط.',
+              'وظيفية: تتذكر اختياراتك، مثل اللغة؛ تُفعَّل بموافقتك فقط.',
+            ],
+            footer: 'يمكنك تغيير اختيارك في أي وقت من إعدادات ملفات تعريف الارتباط أو من متصفحك.',
+          },
+        ],
+      },
+      {
+        title: '9. الأمان',
+        body: 'نحمي البيانات الشخصية عبر ضوابط الوصول والتشفير أثناء النقل والحد ممّن يمكنه الاطلاع عليها. وفي حال وقوع خرق يؤثر على بياناتك ويعرّضك للخطر، سنبلغك وسنبلغ الجهات المختصة وفق ما يقتضيه القانون.',
+        subsections: [],
+      },
+      {
+        title: '10. الأطفال',
+        body: 'خدماتنا غير موجهة لأي شخص دون سن 18 عاماً، ولا ننشئ حسابات لهم عن قصد. لا يجوز للقاصر السفر إلا بحجز يجريه شخص بالغ مسؤول.',
+        subsections: [],
+      },
+      {
+        title: '11. التعديلات على هذه السياسة',
+        body: 'يجوز لنا تحديث سياسة الخصوصية هذه. سننشر النسخة الجديدة على موقعنا الإلكتروني وتطبيقنا مع تاريخ سريان جديد، ونُخطرك بأي تغييرات جوهرية.',
+        subsections: [],
+      },
+      {
+        title: '12. تواصل معنا',
+        body: '',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: ['وايت لاين — الرقم الوطني للعنوان RHGA7630، طريق الملك عبدالعزيز، حي المروج، الرياض 12282، المملكة العربية السعودية', 'البريد الإلكتروني: booking@whitelineglobal.com', 'الهاتف: ‎+966 55 643 1546'],
+          },
+        ],
+      },
     ],
   },
 
@@ -2177,49 +2308,210 @@ const ar: typeof en = {
     hero: {
       h1a: 'الشروط',
       h1b: 'والأحكام',
-      sub: 'مرحباً بك في وايت لاين. بالوصول إلى منصتنا أو حجز خدمات النقل التنفيذية أو التفاعل مع تطبيقاتنا الرقمية، فإنك توافق على الالتزام بهذه الشروط والأحكام. يُرجى مراجعتها بعناية قبل استخدام خدماتنا.',
+      sub: 'تحكم هذه الشروط والأحكام استخدامك لموقع وايت لاين الإلكتروني وتطبيق الركاب وبوابة العملاء التجارية (B2B) وخدمات السائق الخاص المحجوزة عبرها. بإنشائك حساباً أو إجرائك حجزاً، فإنك توافق على هذه الشروط.',
     },
-    effectiveDate: 'تاريخ السريان: 17 أغسطس 2026',
-    copyright: 'وايت لاين. جميع الحقوق محفوظة.',
-    intro: 'تُشكّل هذه الشروط والأحكام ("الشروط") اتفاقية ملزمة قانوناً بينك ("المستخدم") وبين وايت لاين للنقل ("وايت لاين"). باستخدام أي جزء من منصتنا أو تطبيقاتنا أو طلب أي من خدمات النقل لدينا، فإنك تُقرّ بأنك قرأت هذه الشروط وفهمتها وتوافق على الالتزام بها.',
+    effectiveDate: 'آخر تحديث: ديسمبر 2026',
+    copyright: 'مؤسسة وايت لاين سيت. جميع الحقوق محفوظة.',
+    intro: 'تحكم هذه الشروط والأحكام ("الشروط") استخدامك لموقع وايت لاين الإلكتروني (whitelineglobal.com)، وتطبيق الركاب الخاص بوايت لاين، وبوابة العملاء التجارية (B2B)، وخدمات السائق الخاص المحجوزة عبرها (يُشار إليها مجتمعة بـ"الخدمات"). تُقدَّم الخدمات من قِبل مؤسسة وايت لاين سيت (White Line Set Establishment)، السجل التجاري رقم 7021315119، الرقم الضريبي 310835213800003، الرقم الوطني للعنوان RHGA7630، طريق الملك عبدالعزيز، حي المروج، الرياض 12282، المملكة العربية السعودية ("وايت لاين"، "نحن"). بإنشائك حساباً أو إجرائك حجزاً، فإنك توافق على هذه الشروط.',
     sections: [
-      { title: '1. قبول الشروط', body: 'بإنشاء حساب أو إجراء حجز أو استخدام أي خدمة من خدمات وايت لاين، تُقرّ بأنك تجاوزت سن الثامنة عشرة، وتمتلك الأهلية القانونية لإبرام اتفاقية ملزمة، وتقبل هذه الشروط كاملة.', subsections: [] },
-      { title: '2. الخدمات المقدمة', body: 'تقدم وايت لاين خدمات نقل راقية ومتنوعة تشمل:', subsections: [{ title: '', body: '', items: ['رحلة أحادية — نقل مباشر من نقطة لأخرى', 'سائق بالساعة — سائق خاص مخصص يُحتسب بالساعة', 'رحلة المدن — سفر تنفيذي بين المدن', 'خدمة اليوم — مركبة وسائق مخصصان ليوم كامل', 'نقل المطار — استقبال وتوصيل مع تتبع الرحلات'], footer: 'جميع الخدمات خاضعة للتوفر والتسعير والشروط المحددة عند الحجز. تحتفظ وايت لاين بحق تعديل أو تعليق أو إيقاف أي خدمة في أي وقت.' }] },
-      { title: '3. شروط الخدمة', body: 'يوضح هذا القسم آلية الحجز المسبق، وكيفية تأكيد الحجز ووقته، وموعد تقديم الخدمة.', subsections: [
-        { title: '3.1 عملية الحجز', body: 'يمكن إجراء الحجوزات عبر موقعنا الإلكتروني أو تطبيق الجوال أو بالتواصل مع فريق الكونسيرج مباشرة. قبل إتمام الحجز، يُحتسب السعر للرحلة والمركبة المختارتين ويُعرض عليك لمراجعته، وسيُطلب منك إتمام الدفع عبر بوابة الدفع الآمنة لدينا. تحتفظ وايت لاين بحق رفض أي طلب حجز وفق تقديرها الخاص.', items: [] },
-        { title: '3.2 متطلبات الحجز المسبق', body: 'تُجرى جميع الحجوزات مسبقاً لتاريخ ووقت محددين، وفق المتطلبات التالية:', items: ['الحد الأدنى للإشعار المسبق: يجب أن يكون وقت الاستلام المطلوب بعد ساعتين على الأقل من وقت إجراء الحجز، لجميع أنواع الخدمات.', 'نقل المطار: يلزم إدخال رقم رحلة صحيح لنتمكن من تتبع رحلتك وجدولة الاستلام.', 'سائق بالساعة: تُجرى الحجوزات لمدة أدنى قدرها ساعتان. للمدد الأطول يُرجى اختيار حجز نصف يوم أو يوم كامل.', 'رحلة المدن: متاحة في مختلف أنحاء المملكة.', 'رحلة أحادية (بين المدن): يكون الاستلام من الرياض، وتشمل الوجهات: الدمام والخبر وجدة ومكة المكرمة والمدينة المنورة والطائف والأحساء والعلا والخرج والقصيم.', 'نقل المطار متاح في مطارات الرياض وجدة والدمام والمدينة المنورة.'], footer: 'تظل جميع الحجوزات خاضعة لتوفر المركبات والسائقين.' },
-        { title: '3.3 تأكيد الحجز', body: 'بعد تقديم الحجز، نسجّل طلبك ويقوم فريقنا بمراجعته. يُعدّ حجزك مؤكداً فقط عند استلامك تأكيداً من وايت لاين على البريد الإلكتروني الذي قدّمته، وحتى ذلك الحين يُعامل طلبك على أنه قيد الانتظار. يمكنك متابعة حالة حجزك في أي وقت ضمن «رحلاتي»، حيث تنتقل من «بانتظار السائق» إلى «تم تعيين السائق» ثم «مؤكد». إذا لم تستلم تأكيداً واقترب موعد الاستلام، يُرجى التواصل معنا عبر البيانات الواردة في القسم 13.', items: [] },
-        { title: '3.4 موعد تقديم الخدمة', body: 'بعد تأكيد حجزك، ستقدّم وايت لاين الخدمة في التاريخ والوقت وموقع الاستلام المذكورة في حجزك. يعيّن فريق العمليات لدينا سائقاً ومركبة لحجزك، ويمكنك متابعة تقدم رحلتك ضمن «رحلاتي» وهي تنتقل بين «تم تعيين السائق» و«في الطريق» و«وصل السائق» و«جارٍ المشوار». تنتهي الخدمة عند وصولك إلى وجهتك أو عند انتهاء المدة المحجوزة. يجري التعامل مع وقت الانتظار الإضافي أو تغيير المسار أو المحطات الإضافية وفق ما ورد في القسم 4.1.', items: [] },
-        { title: '3.5 دقة المعلومات', body: 'أنت مسؤول عن تقديم معلومات دقيقة وكاملة عند الحجز، بما تشمل مواقع الاستلام والتسليم والتواريخ وعدد الركاب وأي متطلبات خاصة.', items: [] },
-        { title: '3.6 تعديل الحجوزات', body: 'يجب طلب تعديلات الحجوزات المؤكدة بالتواصل مع الدعم. التعديلات خاضعة للتوفر وقد تستلزم تعديل الأسعار.', items: [] },
-      ]},
-      { title: '4. التسعير والدفع', body: '', subsections: [
-        { title: '4.1 الأسعار', body: 'تُعرض جميع الأسعار بالعملة المحلية المعمول بها وتشمل الضرائب المنطبقة ما لم يُذكر خلاف ذلك. قد تنشأ رسوم إضافية عن أوقات الانتظار أو الانحراف عن المسار أو المحطات الإضافية.', items: [] },
-        { title: '4.2 طرق الدفع', body: 'تقبل وايت لاين المدفوعات عبر بطاقات الائتمان والخصم والمحافظ الرقمية والفوترة المؤسسية للحسابات المعتمدة. تشمل طرق الدفع المقبولة: Visa وMastercard ومدى وApple Pay، وتتم المعالجة عبر بوابة دفع آمنة.', items: [] },
-        { title: '4.3 فواتير الشركات وB2B', body: 'يحق للعملاء المؤسسيين المعتمدين الحصول على فواتير شهرية وفق اتفاقيات حساباتهم وحدود الائتمان المحددة.', items: [] },
-      ]},
-      { title: '5. سياسة الإلغاء والاسترداد', body: '', subsections: [
-        { title: '5.1 الإلغاء من قبل المستخدم', body: 'تُطبَّق رسوم الإلغاء بناءً على مدة الإشعار المُقدَّم قبل موعد الاستلام:', items: (_cutoff: number) => [
-          'قبل أكثر من 4 ساعات من الاستلام — مؤهل لاسترداد كامل بنسبة 100٪.',
-          'من ساعتين إلى 4 ساعات قبل الاستلام — مؤهل لاسترداد جزئي بنسبة 50٪.',
-          'أقل من ساعتين قبل الاستلام — لا استرداد (فترة غير قابلة للاسترداد).',
-          'عدم الحضور أو الإلغاء بعد بدء الخدمة — سيُحتسب كامل مبلغ الأجرة.',
-        ] },
-        { title: '5.2 الإلغاء من قبل وايت لاين', body: 'في الحالات النادرة التي تضطر فيها وايت لاين لإلغاء حجز مؤكد، سنُخطرك فوراً ونقدم استرداداً كاملاً أو إعادة جدولة دون رسوم.', items: [] },
-        { title: '5.3 المبالغ المستردة', body: 'تُعالَج المبالغ المستردة المؤهلة على وسيلة الدفع الأصلية خلال 7 أيام عمل، وفقاً لسياسات مزود الدفع ذي الصلة. لا تتحمل وايت لاين المسؤولية عن التأخيرات الناجمة عن معالجات الدفع الخارجية.', items: [] },
-      ]},
-      { title: '6. سلوك المستخدم ومسؤولياته', body: 'عند استخدام خدمات وايت لاين، توافق على:', subsections: [{ title: '', body: '', items: ['معاملة جميع السائقين والموظفين باحترام', 'عدم الانخراط في أي سلوك غير قانوني أو مسيء أو مهدد', 'عدم تناول الكحول أو المواد الخاضعة للرقابة داخل المركبة إلا بإذن صريح', 'عدم التدخين أو الاستخدام في أي مركبة تابعة لوايت لاين', 'ضمان امتثال جميع ركاب حجزك لهذه المعايير', 'تعويض وايت لاين عن أي أضرار تلحق بالمركبة', 'الامتثال لجميع القوانين واللوائح المعمول بها'], footer: 'تحتفظ وايت لاين بحق إنهاء الرحلة ورفض الخدمة مستقبلاً لأي مستخدم ينتهك هذه المعايير.' }] },
-      { title: '7. معايير السائقين', body: 'جميع سائقي وايت لاين مدربون مهنياً وخاضعون للتحقق من الخلفية ومُلزمون بمعايير خدمة صارمة. تراقب وايت لاين أداء السائقين باستمرار من خلال تقييمات الركاب ومراجعات الجودة الداخلية.', subsections: [] },
-      { title: '8. تحديد المسؤولية', body: '', subsections: [
-        { title: '8.1 انقطاع الخدمة', body: 'لا تتحمل وايت لاين المسؤولية عن التأخيرات أو الإلغاءات الناجمة عن ظروف خارجة عن إرادتها كأحوال المرور أو إغلاق الطرق أو الأحداث القاهرة.', items: [] },
-        { title: '8.2 الأضرار غير المباشرة', body: 'لا تتحمل وايت لاين بأي حال المسؤولية عن الأضرار غير المباشرة أو العرضية أو التبعية الناجمة عن استخدام خدماتنا.', items: [] },
-        { title: '8.3 الحد الأقصى للمسؤولية', body: 'لا تتجاوز المسؤولية الإجمالية لوايت لاين تجاهك المبلغ المدفوع مقابل الحجز المحدد المُسبّب للنزاع.', items: [] },
-      ]},
-      { title: '9. الملكية الفكرية', body: 'جميع المحتويات على منصة وايت لاين بما تشمل الشعارات والعلامات التجارية والنصوص والصور والبرمجيات هي الملك الحصري لوايت لاين للنقل ومحمية بموجب قوانين الملكية الفكرية المعمول بها.', subsections: [] },
-      { title: '10. الخصوصية', body: 'يخضع استخدامك لخدمات وايت لاين أيضاً لسياسة الخصوصية الخاصة بنا، المدمجة في هذه الشروط بالإشارة. باستخدام خدماتنا، توافق على جمع معلوماتك واستخدامها ومشاركتها وفق ما هو موضح في سياسة الخصوصية.', subsections: [] },
-      { title: '11. القانون الحاكم وحل النزاعات', body: 'تخضع هذه الشروط لقوانين المملكة العربية السعودية وتُفسَّر وفقها. تُحسم أي نزاعات عبر التفاوض حسن النية أولاً، وإن لم تُحسم، تُحال إلى المحاكم المختصة في الرياض.', subsections: [] },
-      { title: '12. التعديلات', body: 'تحتفظ وايت لاين بحق تحديث أو تعديل هذه الشروط في أي وقت. يُعدّ استمرارك في استخدام خدماتنا بعد أي تعديل قبولاً للشروط المعدّلة.', subsections: [] },
-      { title: '13. تواصل معنا', body: 'لأي استفسارات أو مخاوف تتعلق بهذه الشروط، يُرجى التواصل معنا:', subsections: [{ title: '', body: '', items: ['White Line', 'البريد الإلكتروني: booking@whitelineglobal.com', 'الهاتف: 7770 311 56 966+', 'العنوان: الرياض، المملكة العربية السعودية'] }] },
+      {
+        title: '1. الأهلية والحسابات',
+        body: '',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'يجب أن يكون عمرك 18 عاماً على الأقل لإنشاء حساب أو إجراء حجز. لا يجوز للقاصر السفر إلا بحجز يجريه أحد الوالدين أو الوصي أو شخص بالغ مسؤول.',
+              'يجب تقديم بيانات دقيقة (الاسم ورقم الجوال والبريد الإلكتروني) وإبقاؤها محدثة. أنت مسؤول عن جميع الأنشطة التي تتم عبر حسابك وعن الحفاظ على سرية بيانات الدخول.',
+              'يمكنك حذف حسابك في أي وقت من التطبيق. تُحفظ السجلات التي يلزمنا القانون بحفظها (مثل الفواتير) وفق ما هو موضح في سياسة الخصوصية.',
+              'يجوز لنا تعليق أو إغلاق أي حساب يخالف هذه الشروط أو يسيء استخدام الخدمات أو يقدّم معلومات غير صحيحة.',
+            ],
+          },
+        ],
+      },
+      {
+        title: '2. خدماتنا',
+        body: 'تقدّم وايت لاين خدمات سائق خاص مُحجوزة مسبقاً في المملكة العربية السعودية:',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'نقل المطار — الاستلام من المطار أو التوصيل إليه. يلزم رقم رحلة صحيح لحالات الوصول.',
+              'رحلة داخل المدينة — تنقل مباشر من نقطة إلى أخرى داخل المدينة.',
+              'رحلة بين المدن — السفر بين المدن، بدءاً من الرياض.',
+              'سائق بالساعة — سائق ومركبة بالساعة، بحد أدنى ساعتين.',
+              'خدمة اليوم — سائق ومركبة مخصصان لنصف يوم (4 ساعات) أو ليوم كامل (8 ساعات).',
+            ],
+            footer: 'تُعرض المدن والمطارات وأنواع الخدمات المتاحة في التطبيق والموقع الإلكتروني وقت الحجز، وقد تتغير.',
+          },
+        ],
+      },
+      {
+        title: '3. الحجوزات',
+        body: '',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'تُجرى جميع الحجوزات مسبقاً لتاريخ ووقت محددين. يجب أن يكون وقت الاستلام بعد ساعتين على الأقل من وقت إجراء الحجز.',
+              'تختار فئة المركبة والمركبة نفسها. صور المركبات أمثلة فقط؛ وقد نوفر مركبة من الفئة نفسها وبجودة مماثلة.',
+              'تُعرض حدود الركاب والأمتعة لكل مركبة ويجب الالتزام بها لأسباب تتعلق بالسلامة. يجوز للسائق رفض بدء الرحلة إذا تم تجاوزها.',
+              'يُعدّ الحجز مؤكداً بمجرد نجاح الدفع وظهوره مؤكداً في التطبيق، يليه تأكيد عبر البريد الإلكتروني أو إشعار. يمكنك متابعة حالته في سجل الحجوزات.',
+            ],
+          },
+          {
+            title: 'الحجز لشخص آخر',
+            body: 'يمكنك الحجز لصالح ضيف. يجب عليك تقديم الاسم الصحيح ورقم جوال الضيف، والحصول على موافقته على مشاركة بياناته معنا، والتأكد من التزام الضيف بهذه الشروط. تبقى أنت المسؤول عن الحجز والدفع.',
+            items: [],
+          },
+          {
+            title: '',
+            body: '',
+            items: ['يجب طلب أي تعديلات على حجز مؤكد عبر خدمة العملاء، وتخضع لمدى التوفر. سيُعرض عليك أي تغيير في السعر قبل تطبيقه.'],
+          },
+        ],
+      },
+      {
+        title: '4. الأسعار والدفع',
+        body: '',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'السعر المعروض قبل الدفع هو السعر الإجمالي للرحلة، شاملاً ضريبة القيمة المضافة بنسبة 15٪. ويغطي المسار ووقت الانتظار المشمول والرسوم والمواقف، كما هو مذكور ضمن "ما يشمله الحجز".',
+              'قد يُحتسب وقت انتظار إضافي أو توقفات إضافية أو تغييرات على المسار يُطلب إجراؤها أثناء الرحلة وفق أسعارنا المعلنة. سنُخبرك قبل تطبيقها.',
+              'تُدفع حجوزات الأفراد (B2C) بالكامل وقت الحجز عبر البطاقة (Visa أو Mastercard أو مدى أو Apple Pay) من خلال مزود الدفع المرخّص لدينا. لا تخزّن وايت لاين بيانات بطاقتك الكاملة.',
+              'تتوفر فاتورة ضريبية لكل حجز مدفوع في التطبيق.',
+            ],
+          },
+        ],
+      },
+      {
+        title: '5. الإلغاء والاسترداد',
+        body: 'يمكنك إلغاء الحجز من التطبيق قبل الموعد النهائي للإلغاء الموضح في التطبيق. يجب طلب الإلغاءات بعد ذلك الموعد عبر خدمة العملاء.',
+        subsections: [
+          {
+            title: '',
+            body: 'يعتمد الاسترداد على المدة الزمنية الفاصلة بين الإلغاء وموعد الاستلام:',
+            items: (_cutoff: number) => [
+              'أكثر من 4 ساعات قبل الاستلام — استرداد 100٪ من الأجرة.',
+              'من ساعتين إلى 4 ساعات قبل الاستلام — استرداد 50٪ من الأجرة.',
+              'أقل من ساعتين قبل الاستلام — لا استرداد.',
+              'عدم الحضور، أو الإلغاء بعد بدء الرحلة — لا استرداد؛ يُحتسب كامل الأجرة.',
+            ],
+          },
+          {
+            title: '',
+            body: '',
+            items: [
+              'إذا ألغت وايت لاين حجزاً مؤكداً (لأسباب تشغيلية أو تتعلق بالسلامة أو لظروف قاهرة)، سنخبرك في أقرب وقت ممكن ونقدم استرداداً كاملاً أو حجزاً جديداً دون أي تكلفة إضافية.',
+              'تُعاد المبالغ المستردة إلى وسيلة الدفع الأصلية خلال 7 أيام عمل من الموافقة عليها. قد يستغرق ظهور المبلغ في حسابك البنكي وقتاً أطول.',
+            ],
+          },
+        ],
+      },
+      {
+        title: '6. العملاء المؤسسيون (B2B)',
+        body: '',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'يمكن للشركات التقدم بطلب لفتح حساب مؤسسي عبر بوابة العملاء التجارية (B2B). يجوز لوايت لاين قبول الطلب أو رفضه.',
+              'تُقدَّم الخدمات المؤسسية بموجب عقد موقّع. وفي حال اختلاف العقد عن هذه الشروط، يُطبَّق العقد.',
+              'يقدّم العملاء المؤسسيون طلبات الخدمة عبر البوابة. ولا يكون الطلب ملزماً إلا بعد موافقة وايت لاين عليه.',
+              'تصدر الفواتير عبر البوابة وتُستحق الدفع عبر البطاقة من خلال البوابة أو بالتحويل البنكي إلى الحساب الموضح فيها، بحلول تاريخ الاستحقاق الموضح في الفاتورة.',
+              'تتحمل الشركة مسؤولية مستخدمي البوابة التابعين لها ودقة بيانات الركاب التي تقدّمها.',
+            ],
+          },
+        ],
+      },
+      {
+        title: '7. مسؤولياتك',
+        body: 'يجب عليك وعلى كل من يسافر ضمن حجزك:',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'التواجد في نقطة الاستلام في الموعد المحدد',
+              'معاملة السائقين والموظفين باحترام',
+              'ربط حزام الأمان واتباع تعليمات السلامة الصادرة عن السائق',
+              'عدم التدخين أو استخدام السجائر الإلكترونية أو إحضار الكحول أو المواد غير المشروعة داخل المركبة',
+              'عدم حمل أي أغراض محظورة أو خطيرة',
+              'الالتزام بأنظمة المملكة العربية السعودية أثناء الرحلة',
+            ],
+            footer: 'أنت مسؤول عن أي ضرر يلحق بالمركبة بسببك أو بسبب مرافقيك يتجاوز الاستخدام العادي، بما يشمل تكاليف التنظيف. يجوز للسائق إنهاء الرحلة دون استرداد إذا كان سلوك أحد الركاب يُعرّض السلامة للخطر.',
+          },
+        ],
+      },
+      {
+        title: '8. الأغراض المفقودة',
+        body: 'يُرجى فحص المركبة قبل مغادرتها. أبلغ خدمة العملاء عن أي غرض مفقود في أقرب وقت ممكن؛ سنحاول إيجاده وإعادته إليك، لكننا لسنا مسؤولين عن الأغراض المتروكة داخل المركبة.',
+        subsections: [],
+      },
+      {
+        title: '9. التقييمات والشكاوى',
+        body: 'بعد انتهاء الرحلة يمكنك تقييم السائق عبر التطبيق. يمكنك تقديم شكوى بشأن أي حجز عبر التطبيق أو البوابة التجارية أو من خلال خدمة العملاء. نراجع كل شكوى ونسعى للرد في أقرب وقت ممكن.',
+        subsections: [],
+      },
+      {
+        title: '10. المسؤولية',
+        body: '',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'سنقدّم الخدمات بعناية ومهارة معقولتين.',
+              'لسنا مسؤولين عن التأخيرات أو الإلغاءات الناجمة عن ظروف خارجة عن إرادتنا المعقولة، مثل الازدحام المروري أو إغلاق الطرق أو الأحوال الجوية أو تأخر الرحلات الجوية أو القيود الحكومية.',
+              'لسنا مسؤولين عن الخسائر غير المباشرة، مثل فوات الرحلات الجوية أو الاجتماعات أو الفرص التجارية، ما لم ينص القانون على خلاف ذلك.',
+              'تقتصر مسؤوليتنا الإجمالية عن أي مطالبة متعلقة بحجز ما على المبلغ المدفوع مقابل ذلك الحجز، إلا في الحالات التي لا يسمح فيها القانون بهذا الحد.',
+            ],
+          },
+        ],
+      },
+      {
+        title: '11. الموقع الإلكتروني والتطبيق والمحتوى',
+        body: 'يملك اسم وايت لاين وشعارها وموقعها الإلكتروني وتطبيقاتها ومحتواها جميعاً حقوق وايت لاين الحصرية. يجوز لك استخدامها فقط لحجز خدماتنا وإدارتها. يُحظر نسخها أو إساءة استخدامها أو محاولة التدخل فيها.',
+        subsections: [],
+      },
+      {
+        title: '12. الخصوصية',
+        body: 'نعالج بياناتك الشخصية وفق ما هو موضح في سياسة الخصوصية الخاصة بنا، والتي تُشكّل جزءاً من هذه الشروط.',
+        subsections: [],
+      },
+      {
+        title: '13. التعديلات على هذه الشروط',
+        body: 'يجوز لنا تحديث هذه الشروط. سننشر النسخة الجديدة على موقعنا الإلكتروني وتطبيقنا مع تاريخ سريان جديد، ونُخطرك بأي تغييرات جوهرية. تخضع الحجوزات المؤكدة مسبقاً للشروط السارية وقت إجرائها.',
+        subsections: [],
+      },
+      {
+        title: '14. القانون الحاكم',
+        body: 'تخضع هذه الشروط لقوانين المملكة العربية السعودية وتُفسَّر وفقاً لها. تتم أولاً مناقشة أي نزاع معنا بحسن نية؛ وإذا تعذّر حله، يُحال إلى المحاكم المختصة في مدينة الرياض.',
+        subsections: [],
+      },
+      {
+        title: '15. تواصل معنا',
+        body: '',
+        subsections: [
+          {
+            title: '',
+            body: '',
+            items: [
+              'وايت لاين — الرقم الوطني للعنوان RHGA7630، طريق الملك عبدالعزيز، حي المروج، الرياض 12282، المملكة العربية السعودية',
+              'البريد الإلكتروني: booking@whitelineglobal.com',
+              'الهاتف: ‎+966 55 643 1546',
+              'خدمة العملاء: من السبت إلى الخميس، 9:30 صباحاً حتى 5:30 مساءً',
+            ],
+          },
+        ],
+      },
     ],
   },
 
