@@ -61,7 +61,7 @@ const en = {
     ],
     services: [
       { title: 'Airport Transfer',  desc: 'Airport pickups and drop-offs.' },
-      { title: 'City Trip',           desc: 'Point-to-point travel across Saudi Arabia.' },
+      { title: 'City Trip',           desc: 'Point-to-point travel within the city.' },
       { title: 'Day Service',       desc: 'Full-day vehicle block.' },
       { title: 'Hourly Chauffeur',  desc: 'Keep your chauffeur by the hour.' },
       { title: 'City to City',      desc: 'Intercity travel between major cities.' },
@@ -95,7 +95,7 @@ const en = {
     cards: [
       { title: 'Airport Transfer',   desc: 'Premier airport transfers with real-time flight tracking, proactive delay adjustments, and professional luggage assistance.' },
       { title: 'City to City',        desc: 'Premium intercity travel between Riyadh and major Saudi cities — Makkah, Madinah, and beyond — in absolute comfort and privacy.' },
-      { title: 'City Trip',           desc: 'Private point-to-point travel across Saudi Arabia — relax or conduct business uninterrupted on a direct journey.' },
+      { title: 'City Trip',           desc: 'Private point-to-point travel within the city — relax or conduct business uninterrupted on a direct journey.' },
       { title: 'Day Service',        desc: 'Full-day dedicated transport for back-to-back meetings, VIP hosting, and multi-location itineraries with continuous vehicle availability.' },
       { title: 'Hourly Chauffeur',   desc: 'A dedicated private chauffeur at your disposal for dynamic itineraries, multiple stops, and complete scheduling flexibility.' },
     ],
@@ -246,7 +246,7 @@ const en = {
       items: [
         { label: 'Airport Transfer',   h1a: 'Seamless ', h1b: 'Airport Transfers', h1c: '',     h2a: '& Flight Tracking',     h2b: '',                      body: 'Start or conclude your international journey with absolute peace of mind through our premier airport transfer service. Featuring real-time flight tracking, proactive schedule adjustments for delayed flights, and professional luggage assistance, our chauffeurs ensure a smooth, effortless transition between the terminal and your final destination.' },
         { label: 'City to City',       h1a: 'Seamless ', h1b: 'Intercity Travel', h1c: '',        h2a: 'Between Major Cities',   h2b: '',                      body: 'Bridge the distance between Riyadh and Saudi Arabia\'s major cities in absolute comfort. Our city-to-city service provides a private, uninterrupted journey in a luxury vehicle — perfect for Riyadh to Makkah, Riyadh to Madinah, and beyond. Relax, prepare for your next engagement, or conduct business confidentially across every mile.' },
-        { label: 'City Trip',           h1a: '',          h1b: 'Point-To-Point', h1c: ' Travel', h2a: 'Across Saudi Arabia',      h2b: '',                      body: 'Move seamlessly in absolute comfort and tranquility. Our City Trip service provides a smooth, private, single-destination journey within an elite luxury vehicle, allowing you to relax, prepare for an upcoming meeting, or conduct confidential business on a direct route.' },
+        { label: 'City Trip',           h1a: '',          h1b: 'Point-To-Point', h1c: ' Travel', h2a: 'Within The City',      h2b: '',                      body: 'Move seamlessly in absolute comfort and tranquility. Our City Trip service provides a smooth, private, single-destination journey within an elite luxury vehicle, allowing you to relax, prepare for an upcoming meeting, or conduct confidential business on a direct route.' },
         { label: 'Day Service',        h1a: 'Dedicated Full-Day', h1b: '',      h1c: '',         h2a: '',                       h2b: 'Professional Transport',  body: "Secure a dedicated professional transportation partner for your entire day's schedule. Perfect for back-to-back corporate meetings, VIP hosting, and complex multi-location event itineraries, this comprehensive service guarantees continuous vehicle availability, flawless coordination, and uncompromised discretion from your first morning departure until late into the evening." },
         { label: 'Hourly Chauffeur',   h1a: 'On-Demand Hourly', h1b: '',        h1c: '',         h2a: '',                       h2b: 'Chauffeur Service',       body: 'Enjoy the ultimate convenience of dedicated mobility with a private chauffeur entirely at your disposal throughout the day. Designed for dynamic, ever-changing itineraries and multiple consecutive stops, this bespoke service offers unmatched flexibility, allowing you to move through your schedule at your own pace while your vehicle and driver remain ready and waiting nearby.' },
       ],
@@ -706,8 +706,8 @@ const en = {
   oneWayRidePage: {
     hero: {
       h1a: 'Direct Point-To-Point',
-      h1b: 'Travel Across Saudi Arabia',
-      sub: 'Experience seamless, point-to-point transportation across Saudi Arabia, meticulously designed for efficiency and elegance. Whether you are heading to a high-stakes corporate briefing, a private appointment, or an evening engagement, your journey remains direct, private, and perfectly timed — wherever your destination.',
+      h1b: 'Travel Within The City',
+      sub: 'Experience seamless, point-to-point transportation within the city, meticulously designed for efficiency and elegance. Whether you are heading to a high-stakes corporate briefing, a private appointment, or an evening engagement, your journey remains direct, private, and perfectly timed — wherever your destination.',
       btn1: 'Book City Trip',
       btn2: 'Explore Service',
     },
@@ -1390,7 +1390,7 @@ const ar: typeof en = {
     ],
     services: [
       { title: 'نقل المطار',    desc: 'استقبال وتوصيل من وإلى المطار.' },
-      { title: 'رحلة المدن',       desc: 'تنقل من نقطة لأخرى في مختلف أنحاء المملكة.' },
+      { title: 'رحلة المدن',       desc: 'تنقل من نقطة لأخرى داخل المدينة.' },
       { title: 'خدمة اليوم',      desc: 'حجز السيارة ليوم كامل.' },
       { title: 'سائق بالساعة',   desc: 'احتفظ بسائقك الخاص بالساعة.' },
       { title: 'من مدينة إلى مدينة', desc: 'سفر بين كبرى المدن السعودية.' },
@@ -1424,7 +1424,7 @@ const ar: typeof en = {
     cards: [
       { title: 'نقل المطار',    desc: 'نقل مطار احترافي مع تتبع الرحلات فورياً وتعديل المواعيد تلقائياً ومساعدة متخصصة في الأمتعة.' },
       { title: 'من مدينة إلى مدينة', desc: 'سفر فاخر بين الرياض وكبرى مدن المملكة — مكة والمدينة وغيرها — بكل راحة وخصوصية.' },
-      { title: 'رحلة المدن',    desc: 'رحلة خاصة من نقطة إلى نقطة في مختلف أنحاء المملكة — استرخِ أو أنجز أعمالك دون انقطاع في رحلة مباشرة.' },
+      { title: 'رحلة المدن',    desc: 'رحلة خاصة من نقطة إلى نقطة داخل المدينة — استرخِ أو أنجز أعمالك دون انقطاع في رحلة مباشرة.' },
       { title: 'خدمة اليوم',   desc: 'نقل مخصص ليوم كامل للاجتماعات المتلاحقة واستضافة كبار الشخصيات والفعاليات متعددة المواقع.' },
       { title: 'سائق بالساعة', desc: 'سائق خاص مخصص بالكامل لك طوال اليوم، مع مرونة تامة للتنقل بين مواعيد متعددة وتغييرات فورية في الجدول.' },
     ],
@@ -1565,7 +1565,7 @@ const ar: typeof en = {
       items: [
         { label: 'نقل المطار',     h1a: 'نقل ',           h1b: 'سلس من المطار',   h1c: '',          h2a: 'وتتبع الرحلات',         h2b: '',                     body: 'ابدأ رحلتك الدولية أو اختتمها بتمام الطمأنينة عبر خدمة نقل المطار المتميزة لدينا. مع تتبع الرحلات لحظياً وتعديلات استباقية عند التأخير ومساعدة احترافية بالأمتعة، يضمن سائقونا انتقالاً سلساً بين الصالة ووجهتك النهائية.' },
         { label: 'من مدينة إلى مدينة', h1a: 'سفر ',       h1b: 'سلس بين المدن',   h1c: '',          h2a: 'بين كبرى المدن السعودية', h2b: '',                  body: 'قطع المسافة بين الرياض وكبرى مدن المملكة في راحة تامة. توفر لك خدمتنا بين المدن رحلة خاصة ومريحة على متن مركبة فاخرة — مثالية للتنقل بين الرياض ومكة أو المدينة وغيرها. استرخِ وأنجز أعمالك أو استعد لمواعيدك دون أي انقطاع.' },
-        { label: 'رحلة المدن',     h1a: '',               h1b: 'رحلة مباشرة',    h1c: ' في مختلف أنحاء المملكة', h2a: 'من نقطة إلى نقطة',    h2b: '',                     body: 'تنقّل بسلاسة في راحة وهدوء تامَّين. توفر خدمة رحلة المدن لدينا بيئة خاصة سلسة إلى وجهة واحدة داخل مركبة فاخرة، تتيح لك الاسترخاء والتحضير لاجتماعك القادم أو إجراء أعمالك السرية في رحلة مباشرة.' },
+        { label: 'رحلة المدن',     h1a: '',               h1b: 'رحلة مباشرة',    h1c: ' داخل المدينة', h2a: 'من نقطة إلى نقطة',    h2b: '',                     body: 'تنقّل بسلاسة في راحة وهدوء تامَّين. توفر خدمة رحلة المدن لدينا بيئة خاصة سلسة إلى وجهة واحدة داخل مركبة فاخرة، تتيح لك الاسترخاء والتحضير لاجتماعك القادم أو إجراء أعمالك السرية في رحلة مباشرة.' },
         { label: 'خدمة يوم كامل', h1a: 'نقل احترافي',    h1b: '',                 h1c: '',          h2a: '',                      h2b: 'طوال اليوم',           body: 'احجز شريكاً متخصصاً في النقل لجدولك اليومي الكامل. مثالي للاجتماعات المؤسسية المتلاحقة واستضافة كبار الشخصيات والفعاليات متعددة المواقع، يضمن توافر المركبة باستمرار والتنسيق السلس والخصوصية التامة من أول تحرك صباحاً حتى آخر الليل.' },
         { label: 'سائق بالساعة',   h1a: 'سائق خاص',       h1b: '',                 h1c: '',          h2a: '',                      h2b: 'عند الطلب بالساعة',    body: 'استمتع بأقصى درجات المرونة مع سائق خاص تحت تصرفك طوال اليوم. مثالية للمواعيد المتغيرة وعدة محطات متتالية، توفر لك هذه الخدمة حرية التنقل بالوتيرة التي تناسبك بينما تظل مركبتك وسائقك في انتظارك.' },
       ],
@@ -2035,8 +2035,8 @@ const ar: typeof en = {
   oneWayRidePage: {
     hero: {
       h1a: 'نقل مباشر من نقطة إلى نقطة',
-      h1b: 'في مختلف أنحاء المملكة',
-      sub: 'استمتع بتنقل سلس من نقطة إلى نقطة في مختلف أنحاء المملكة، مصمم بعناية للكفاءة والأناقة. سواء كنت متجهاً إلى اجتماع مؤسسي مهم أو موعد خاص أو مناسبة مسائية، تبقى رحلتك مباشرة وخاصة ومنضبطة التوقيت.',
+      h1b: 'داخل المدينة',
+      sub: 'استمتع بتنقل سلس من نقطة إلى نقطة داخل المدينة، مصمم بعناية للكفاءة والأناقة. سواء كنت متجهاً إلى اجتماع مؤسسي مهم أو موعد خاص أو مناسبة مسائية، تبقى رحلتك مباشرة وخاصة ومنضبطة التوقيت.',
       btn1: 'احجز رحلة المدن',
       btn2: 'استكشف الخدمة',
     },
