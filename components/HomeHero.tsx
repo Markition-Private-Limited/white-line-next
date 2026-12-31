@@ -216,13 +216,14 @@ const cardVariants = {
 const SERVICE_API_KEYS = ['airport', 'city_trip', 'day_service', 'hourly', 'city_to_city'] as const
 
 export default function HomeHero() {
-  const { trans, dir } = useLanguage()
+  const { trans, dir, lang } = useLanguage()
   const isRtl = dir === 'rtl'
   const { hero } = trans
   const [bannerIndex, setBannerIndex] = useState(0)
   const heroSlide = hero.slides[bannerIndex] ?? hero.slides[0]
   const [loginOpen, setLoginOpen] = useState(false)
   const [availableKeys, setAvailableKeys] = useState<string[] | null>(null)
+  const [serviceCopy, setServiceCopy] = useState<Record<string, { label: string; description: string }>>({})
   const [halfDayHours, setHalfDayHours] = useState<number>(4)
   const [fullDayHours, setFullDayHours] = useState<number>(8)
   const [unavailableDialog, setUnavailableDialog] = useState<string | null>(null)
@@ -237,7 +238,13 @@ export default function HomeHero() {
       .then(r => r.json())
       .then(json => {
         if (json?.success && Array.isArray(json.data?.service_types)) {
-          setAvailableKeys(json.data.service_types.map((s: { key: string }) => s.key))
+          const types = json.data.service_types as { key: string; label?: string; description?: string }[]
+          setAvailableKeys(types.map(s => s.key))
+          const copy: Record<string, { label: string; description: string }> = {}
+          for (const s of types) {
+            if (s.label && s.description) copy[s.key] = { label: s.label, description: s.description }
+          }
+          setServiceCopy(copy)
         }
         if (json?.success && json.data?.durations) {
           if (json.data.durations.half_day_hours) setHalfDayHours(json.data.durations.half_day_hours)
@@ -245,7 +252,7 @@ export default function HomeHero() {
         }
       })
       .catch(() => {/* keep defaults */})
-  }, [])
+  }, [lang])
 
   const [bookingType, setBookingType] = useState<BookingService | null>(() => {
     if (typeof window === 'undefined') return null
@@ -374,7 +381,9 @@ export default function HomeHero() {
             variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.1, delayChildren: 0.75 } } }}
           >
             {sortedIndices.map((origIdx) => {
-              const s = hero.services[origIdx]
+              const apiKey = SERVICE_API_KEYS[origIdx]
+              const apiCopy = serviceCopy[apiKey]
+              const s = { title: apiCopy?.label ?? hero.services[origIdx].title, desc: apiCopy?.description ?? hero.services[origIdx].desc }
               const unavail = !isCardAvailable(origIdx)
               return (
                 <motion.div key={origIdx} className="relative h-full" variants={cardVariants}>
